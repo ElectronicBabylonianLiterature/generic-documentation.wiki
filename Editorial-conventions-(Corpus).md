@@ -183,6 +183,7 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 
 ##### Apparatus entries (Variants)
 * If a word of the reconstructed line is missing in a manuscript the apparatus entry for that should be † NinNA1 ø
+* A shorthand for simple variants can be the parenthesis: if some manuscripts contain the conjunction `u` and others omit it, this can be indicated by transcribing `(u)` in the composite line.
 * If manuscripts vary above the level of the single word, this should be documented with an apparatus entry that refers to the whole line. To indicate that an apparatus entry refers to a whole line put the `†`-symbol in front of the first word.
 
 ##### Strict \$-line conventions for states
