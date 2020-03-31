@@ -11,7 +11,7 @@ A manuscript is a fragment that has properly been identified as a textual witnes
 ## 2 List of Manuscripts
 ### 2.2 Information Pertaining to a Composition
 #### 2.2.1 Chapter
-A chapter is a part of a composition. The division of a composition into chapters should follow ancient conventions (ṭuppu, nisḫu, pirsu &cet.) whereever possible (CLASSIFICATION: „Ancient“).
+A chapter is a part of a composition. The division of a composition into chapters should follow ancient conventions (_ṭuppu_, _nisḫu_, _pirsu_ &cet.) whereever possible (CLASSIFICATION: „Ancient“).
 If no ancient division into chapters is known the division into chapters can be used to establish a conventional order among the sections of a composition that can not be fully reconstructed yet (CLASSIFICATION: „Modern“).
 #### 2.2.2 Stage
 Is a property of a composition, not of a single manuscript. It pertains to a distinct developmental stage of a composition’s literary, redaction or textual history.
