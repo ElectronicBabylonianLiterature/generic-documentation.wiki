@@ -19,7 +19,7 @@ Is a property of a composition, not of a single manuscript. It pertains to a dis
 A version describes a distinguishable form of a composition within one of its developmental stages. To distinguish between versions is particularly important when dealing with the fluidity of textual traditions in the Old-Babylonian period.
 #### 2.2.4 Summary of the Nesting of Categories
 `composition > stage > version > chapter > manuscript` 
-### 2.3 Information Pertaining to the mMnuscripts
+### 2.3 Information Pertaining to the Manuscripts
 #### 2.3.1 Provenance
 * Assyria		`Assa`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aššur		`Ašš`
