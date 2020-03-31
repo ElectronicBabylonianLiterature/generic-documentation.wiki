@@ -222,7 +222,7 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 * (||) indicates that the place of the caesura is not entirely certain
 * Avoid genitive in /e/ except for Assyrian tablets
 * *qereb*, not *qirib*
-* *ilū,* not *ilānu* for DINGIR.DINGIR and DINIGR-MEŠ
+* *ilū,* not *ilānu* for DINGIR.DINGIR and DINGIR-MEŠ
 * For the normalisation of I-*w* preterite forms we use the short and not the long forms, so *ubil*, not *ūbil* (*pace* v.Soden)
 * Vetitive particle should be put as *ai* following CDA
 * *igigū*/*ī* and *anukkū*/*ī*
