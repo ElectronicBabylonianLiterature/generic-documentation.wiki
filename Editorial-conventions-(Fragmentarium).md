@@ -6,7 +6,7 @@
 The eBL project uses a simplified version of the A(scii)T(ransliteration)F(ormat). The ATF, used both by CDLI (in its ASCII version) and by Oracc (in its Unicode version), is the most popular format for
 the transliteration of cuneiform texts. 
 
-             A complete guide to Oracc ATF can be found at *http://oracc.org/doc/help/editinginatf/*
+             A complete guide to Oracc ATF can be found [here](http://oracc.org/doc/help/editinginatf/). The eBL-specific conventions are documented [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md).
 
 1.  Avoid using accents. Use instead Unicode subindex numbers (Alt + Number)
 
