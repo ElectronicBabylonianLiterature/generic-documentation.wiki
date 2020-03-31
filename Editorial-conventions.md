@@ -224,7 +224,7 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 * Avoid genitive in /e/ except for Assyrian tablets
 * *qereb*, not *qirib*
 * *ilū,* not *ilānu* for DINGIR.DINGIR and DINGIR-MEŠ
-* For the normalisation of I-*w* preterite forms we use the short and not the long forms, so *ubil*, not *ūbil* (*pace* v.Soden)
+* For the normalisation of I-*w* preterite forms we use the short and not the long forms, so *ubil*, not *ūbil* (*pace* v.Soden, with Huehnergard “Three Notes on Akkadian Morphology,” _Fs Lambdin_ (1987) pp. 191–193).
 * Vetitive particle should be put as *ai* following CDA
 * *igigū*/*ī* and *anukkū*/*ī*
 * *ayyu* „which“, not *ayyû*
