@@ -1,6 +1,11 @@
 # Conventions for the Use of the Manuscript Editor
 # eBL
 
+> Ohne feste kritische Grundlage wird das philologische Gebäude auf Sand aufgeführt und die philologische Wissenschaft gestaltet sich zum bloßen Dilettantismus
+
+> W. Freund, [_Triennium philologicum oder Grunzüge der philologischen Wissenschaften_](https://books.google.de/books?id=PFJeAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false). Leipzig, 1874
+
+
 ## 1 Basic Concepts and Terminology
 ### 1.1 Fragment
 A fragment is an inscribed physical artifact, usually a part of a clay tablet. Fragments are edited in the [Fragmentarium](https://www.ebabylon.org/fragmentarium), especially if they haven’t been published and assigned yet.
