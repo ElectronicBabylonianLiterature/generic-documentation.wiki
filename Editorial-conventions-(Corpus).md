@@ -96,7 +96,7 @@ UrkHelSch1
 UrkHelSch2
 &cet.
 ```
-##### 2.2.4.1 And what about the script?
+##### 2.2.4.1 And What About the Script?
 As the script of a given tablet can almost always be deduced form the combination of provenance and period, information about the script (or ductus) is not included in the siglum.
 For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`
 ##### 2.2.4.2 Disambiguator
