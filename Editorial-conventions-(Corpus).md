@@ -135,22 +135,22 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 * **SIDE**: Use `o` for obverse, `r` for reverse, `i`, `ii`, `iii` &cet for columns. If a first column of a tablet is not preserved add a `'` to the column number. See the documentation [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels).
 * **LINE_OF_TABLET**: Use arabic numerals. Add `'` to the line number, if the first line of a tablet or column is not preserved. Add lower case letters (`a`, `b`, `c` &cet.) to the line number if a line of tablet contains more than one line of text. If a line of text is spread over multiple lines of tablet give the first and the last line of tablet and put a hyphen inbetween (e.g. `1-3`).
 #### 3.2.2 Transliteration
-* The transliteration should follows the eBL-ATF conventions that also apply to the *Fragmentarium*.
+* The transliteration should follows the eBL-ATF conventions that also apply to the [Fragmentarium](https://www.ebabylon.org/fragmentarium). For a grammar, see [here](/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md).
 * If a line of text is spread over multiple lines of tablet indicate the linebreaks with a `|`.
 * If a word is partly preseverd the spelling of the broken part is to be supplied. It should be avoided to give several options for a spelling, like `šu/šu₂` or `tu/tu₂/tu₄/ta/ta₂/ta₃/...` &cet.
 * If a line is partly broken off, it should be indicated how many signs are lost by putting the respective number of `x`-signs between square brackets, e.g. `[x x x] e-liš la na-bu-u₂ ša₂-ma-mu`
 ##### Extra-textual and material features
 * **rulings**: `$(single/double ruling)` to be put at the end of the line that precedes the ruling
 * **preserved edges**: `$ (end of side/column)` to be put at the end of the last line of a side or column
-* **erasure**
+
 ##### Broken parts
 * Don’t use `[...]`, unless there is no other option (e.g. variant lines, that are only partially preserved, commentaries that are only preserved in a single partly preserved manuscript etc.).
 * The estimation of the size of a gap or part that is broken off should always be indicated by the respective number of `x`-signs between square brackets.
 * For complex signs like e.g. ABZU put one `x`.
 
 ##### Erasures
--   `°\<ERASED_SIGNS\>\\\<SIGNS_WRITTEN_OVER_AN_ERASURE\>°`
--   There is no need to combine the mark-up of erased signs with the mark-up of superfluos signs (`\<\<KA\>\>`).
+-   `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°` (see grammar [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#text-lines))
+-   There is no need to combine the mark-up of erased signs with the mark-up of superfluos signs (`<<KA>>`).
 
 ##### Logograms
 -   `ABZU`, not `ZU.AB`
@@ -170,19 +170,19 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 
 ##### Editorial annotations
 
-* Use \$(beginning of excerpt) after the first line of an excerpt, if the beginning of the excerpt is preserved
-* Use \$(end of excerpt) after the last line of an excerpt, if the end of the excerpt is preserved
-* Put !? after a sign to indicate that it needs collation
-* Mark emendations as zu!(SU), not zu!(“SU”) or zu!(copy: “SU”) etc.
-* There is no special mark-up for signs that are documented in older copies but not preserved anymore in the actual state of the respective tablet. In such cases a comment can be put in the \#note to the respective line.
-* If a manuscript omits a line of text, document this as e.g. NinNA1. \$(1 line omitted)
+* Use `$(beginning of excerpt)` after the first line of an excerpt, if the beginning of the excerpt is preserved
+* Use `$(end of excerpt)` after the last line of an excerpt, if the end of the excerpt is preserved
+* Put `!?` after a sign to indicate that it needs collation
+* Mark emendations as `zu!(SU)`, not zu!(“SU”) or zu!(copy: “SU”) etc.
+* There is no special mark-up for signs that are documented in older copies but not preserved anymore in the actual state of the respective tablet. In such cases a comment can be put in the `#note` to the respective line.
+* If a manuscript omits a line of text, document this as e.g. `NinNA1. $(1 line omitted)`
 
 ##### Manuscript sigla
 
-* In a multi-tablet composition tablets containing catchlines should be assigned a “Quo”-Siglum in the edition of the chapter that the catchline refers to. So if e.g. NinNA1 would be a manuscript of SB Gilg. II and contained a catchline that refers to SB Gilg. III, it should have NinNAQuo1 as its siglum in the edition of SB Gilg. III.
+* In a multi-tablet composition tablets containing catchlines should be assigned a “Quo”-Siglum in the edition of the chapter that the catchline refers to. So if e.g. `NinNA1` would be a manuscript of SB Gilg. II and contained a catchline that refers to SB Gilg. III, it should have NinNAQuo1 as its siglum in the edition of SB Gilg. III.
 
 ##### Apparatus entries (Variants)
-* If a word of the reconstructed line is missing in a manuscript the apparatus entry for that should be † NinNA1 ø
+* If a word of the reconstructed line is missing in a manuscript the apparatus entry for that should be `† NinNA1 ø`
 * A shorthand for simple variants can be the parenthesis: if some manuscripts contain the conjunction `u` and others omit it, this can be indicated by transcribing `(u)` in the composite line.
 * If manuscripts vary above the level of the single word, this should be documented with an apparatus entry that refers to the whole line. To indicate that an apparatus entry refers to a whole line put the `†`-symbol in front of the first word.
 
