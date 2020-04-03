@@ -8,7 +8,7 @@
 - Write tests for your code. Test Driven Development is recommended but not mandatory. There is no hard requirement for code coverage but it should improve over time.
 - Prefer a single branch workflow. If branches are needed use [GitHub Flow](https://guides.github.com/introduction/flow/).
 - Implement a proper domain model. Avoid passing data around in dictionaries.
-- Prefer immutable value objects. [attrs](https://attrs.readthedocs.io/) and [Immutable](https://immutable-js.github.io/immutable-js) make the task easier.
+- Prefer immutable value objects. [attrs](https://attrs.readthedocs.io/) and [Immer](https://immerjs.github.io/immer/) make the task easier.
 - Update this documentation if an issue which is not covered arises.
 - When contributing to projects outside eBL adhere to their standards.
 
@@ -16,7 +16,7 @@
 
 - Use [Prettier](https://prettier.io) or [JavaScript Standard Style](https://standardjs.com/).
 - Stick to the [good parts](https://smile.amazon.de/JavaScript-Parts-Working-Shallow-Grain/dp/0596517742).
-- Consider using TypeScript.
+- Consider using  statically typed alternative (e.g. [TypeScript](typescriptlang.org)).
 
 ## Python
 
