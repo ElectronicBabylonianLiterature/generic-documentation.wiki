@@ -121,7 +121,7 @@ The format of the museum and accession numbers should follow the conventions tha
 * BM → `BM.`
 * Don’t use leading zeros.
 * BM accession numbers are given as 1889,0426.165 (without any prefixes).
-* If there is a museum and an accession number the museum number suffixes.
+* If there is a museum and an accession number the museum number suffices.
 ## 3 Edition
 ### 3.1 Editorial Principles
 The editions prepared within the framework of the eBL-project are both critical and diplomatic: Diplomatic because every textual withness is transliterated with as little editorial intervention as possible; critical because the score transliteration is accompanied by a normalised version of the respective line that results from the critical-comparative activity of the editor and doesn’t have to agree with any particular manuscript or with the version attested by the majority of the witnesses.
