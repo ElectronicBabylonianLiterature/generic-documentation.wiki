@@ -7,3 +7,13 @@
 * Vowels (`[aeiuAEIU]`) can have acute and grave accents, which correspond to `₂` and `₃` in the sign respectively. Thus, `šá` → `ša₂`, `àm` → `am₃`
 
 # C-ATF
+
+# Archibab ATF
+
+* `()` → `{}` (i.e., determinatives)
+* `⸢SIGN-SIGN SIGN SIGN⸣` → `SIGN#-SIGN# SIGN# SIGN#`
+* `(?)` → `?` (after signs)
+* `(!)` → `!` (after signs)
+* As in the ATF Legacy Grammar, Vowels (`[aeiuAEIU]`) can have acute and grave accents, which correspond to `₂` and `₃` in the sign respectively. Thus, `šá` → `ša₂`, `àm` → `am₃`
+* The lemmatization is not convertible, since it uses French GWs
+![Capture d’écran 2020-04-17 à 11 32 53](https://user-images.githubusercontent.com/39047733/79564025-2e705500-80ae-11ea-98b3-76392e32be55.png)
