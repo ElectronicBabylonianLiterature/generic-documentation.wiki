@@ -1,5 +1,7 @@
 [eBL-ATF specification](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md)
 
+* eBL validates transliterations against a sign list. If a value is not present in the sign list, the transliteration is considered invalid even if the syntax is correct.
+
 # Oracc ATF
 * `$` for `Is not a logogram` (see [here](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html#d2e18948)) is not supported. It should be removed from the text.
 * [Line number is a sequence of non-space characters](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/structuretutorial/index.html#d2e18411). Conversion to the stricter eBL-format is not possible in the general case.
