@@ -6,7 +6,7 @@
 * `$` for `Is not a logogram` (see [here](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html#d2e18948)) is not supported. It should be removed from the text.
 * [Line number is a sequence of non-space characters](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/structuretutorial/index.html#d2e18411). Conversion to the stricter eBL-format is not possible in the general case.
 * [\* = Bullet](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html#d2e19777), the "1" used at the start of each line in lexical texts, omen compendia, etc.. Should be converted to DIŠ.
-
+* `\t` is converted to → ` `
 ## Legacy grammar
 * Vowels (`[aeiuAEIU]`) can have acute and grave accents, which correspond to `₂` and `₃` in the sign respectively. Thus, `šá` → `ša₂`, `àm` → `am₃`
 
