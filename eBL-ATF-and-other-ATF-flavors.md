@@ -7,8 +7,13 @@
 * [Line number is a sequence of non-space characters](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/structuretutorial/index.html#d2e18411). Conversion to the stricter eBL-format is not possible in the general case.
 * [\* = Bullet](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html#d2e19777), the "1" used at the start of each line in lexical texts, omen compendia, etc.. Should be converted to DIŠ.
 * `\t` always will be converted to a space character ` `.
+
 ## Legacy grammar
 * Vowels (`[aeiuAEIU]`) can have acute and grave accents, which correspond to `₂` and `₃` in the sign respectively. Thus, `šá` → `ša₂`, `àm` → `am₃`
+
+## Lemmatization
+
+In Oracc lemmatization is done with `#lem:` lines. eBL has specialized GUI for lemmatization, which is separate from the transliteration. Oracc transliteration needs to be converted and saved first. Then the Oracc lemmatization has to be converted to the eBL lemmatization object and updated to the fragment.
 
 # C-ATF
 
