@@ -9,4 +9,4 @@
 8) Add Description Label and Crop Photomontage
 # Detailed Instructions
 ## 1) Choose Layer Order for Fragments
-![](images/photomon_bg-frag.png) <!-- .element height="25%" width="25%" -->
+<img src="images/photomon_bg-frag.png" width="40%">
