@@ -9,3 +9,4 @@
 8) Add Description Label and Crop Photomontage
 # Detailed Instructions
 ## 1) Choose Layer Order for Fragments
+![](images/photomon_bg-frag.png)
