@@ -41,7 +41,7 @@ For both images do the following:
 * Switch to image of foreground fragment by clicking on the respective thumbnail image 
 at the top margin of the window
 
-<img src="images/photomon_header.png" width="50%">
+<p style="text-align:center;"><img src="images/photomon_header.png" width="40%"></p>
 
 * Again, select _Crop Tool_ and crop image to the desired section. This time, it is important that your cropped image only leaves one side of the foreground fragment and has it completely surrounded by an even (black) background
 
