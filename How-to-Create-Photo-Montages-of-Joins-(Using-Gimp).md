@@ -16,8 +16,8 @@ the inscribed surface and no sub-surface parts of the foreground fragment
 will cover the background fragment:
 
 | foreground fragment | background fragment |
-| --- | --- |
-| <img src="images/photomon_fg-frag.png" width="35%"> | <img src="images/photomon_bg-frag.png" width="35%"> |
+| :---: | :---: |
+| <img src="images/photomon_fg-frag.png" width="50%"> | <img src="images/photomon_bg-frag.png" width="50%"> |
 
 ## 2) Create Empty Black Canvas onto Which to Fit Both Fragments
 * Click on **[File]** > **[New...]**
