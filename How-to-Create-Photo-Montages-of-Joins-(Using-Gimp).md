@@ -62,6 +62,9 @@ at the top margin of the window
 * Transform fragments to make them join neatly
 * For this, select layer you would like to transform by clicking on the respective thumbnail image 
 in the layer bar to the right of the window
+
+<img src="images/photomon_layers.png" width="40%">
+
 * The main tools you will need to transform fragments are:
 	* The _Move Tool_ (**[<img src="images/photomon_move.png" width="3%">]** or **[M]**)
 	* The _Rotate Tool_ (**[<img src="images/photomon_rotate.png" width="3%">]** or **[Shift]** + **[R]**)
