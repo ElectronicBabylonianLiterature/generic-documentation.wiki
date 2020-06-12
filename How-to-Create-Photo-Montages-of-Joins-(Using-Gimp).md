@@ -40,7 +40,15 @@ For both images do the following:
 ## 5) Crop and Clip Image of Foreground Fragment
 * Switch to image of foreground fragment by clicking on the respective thumbnail image 
 at the top margin of the window
+
+<img src="images/photomon_header.png" width="50%">
+
 * Again, select _Crop Tool_ and crop image to the desired section. This time, it is important that your cropped image only leaves one side of the foreground fragment and has it completely surrounded by an even (black) background
+
+| correct cropping section | problematic cropping section |
+| :---: | :---: |
+| <img src="images/photomon_cropping-1.png" width="50%"> | <img src="images/photomon_cropping-2.png" width="50%"> |
+
 * Select _Fuzzy Select Tool_ by clicking on **[<img src="images/photomon_fuzzy.png" width="3%">]** or by pressing **[U]**
 * Click anywhere in the even background. This will select everything but the fragment
 * Now, invert this selection by pressing **[CTRL]** + **[I]**
@@ -61,11 +69,9 @@ in the layer bar to the right of the window
 
 ## 8) Add Description Label and Crop Photomontage
 * You can add a description label to indicate which fragments you have joined
-* For this, select _Text Tool_ (**[<img src="images/photomon_text.png" width="3%">]** or **[T]**)
+* For this, select _Text Tool_ (**[<img src="images/photomon_text.png" width="2%">]** or **[T]**)
 * Click where you want to add your label to the canvas
 * Type in the information you would like to give
 * Change font size and colour by first selecting what you have typed (**[CTRL]** + **[A]**)
 and then changing the necessary parameters in the menu above your text
 * Remove any excess margins of the photomontage by cropping it with the _Crop Tool_
-
-<img src="images/photomon_bg-frag.png" width="40%">
