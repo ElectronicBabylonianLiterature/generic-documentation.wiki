@@ -14,8 +14,9 @@ for the two joining fragments:
 * The foreground fragment should be the one with the clearer break edge, so that only 
 the inscribed surface and no sub-surface parts of the foreground fragment 
 will cover the background fragment:
-<img src="images/photomon_fg-frag.png" width="35%">foreground fragment
-<img src="images/photomon_bg-frag.png" width="35%">background fragment
+
+| <img src="images/photomon_fg-frag.png" width="35%"> | <img src="images/photomon_bg-frag.png" width="35%"> |
+| foreground fragment | background fragment |
 
 ## 2) Create Empty Black Canvas onto Which to Fit Both Fragments
 * Click on **[File]** > **[New...]**
