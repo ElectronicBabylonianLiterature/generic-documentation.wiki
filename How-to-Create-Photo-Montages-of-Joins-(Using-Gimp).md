@@ -29,7 +29,7 @@ For both images do the following:
 * In GIMP, insert image into new canvas: **[File]** > **[Create]** > **[From Clipboard]**
 
 ## 4) Crop Image of Background Fragment
-* Select _Crop Tool_ by clicking on **[<img src="images/photomon_crop.png" width="5%">]** or by pressing **[Shift]** + **[C]**
+* Select _Crop Tool_ by clicking on **[<img src="images/photomon_crop.png" width="2%">]** or by pressing **[Shift]** + **[C]**
 * Drag a margin around the part of the image you want to use in the photomontage
 * Confirm by hitting **[Enter]**
 
@@ -37,7 +37,7 @@ For both images do the following:
 * Switch to image of foreground fragment by clicking on the respective thumbnail image 
 at the top margin of the window
 * Again, select _Crop Tool_ and crop image to the desired section. This time, it is important that your cropped image only leaves one side of the foreground fragment and has it completely surrounded by an even (black) background
-* Select _Fuzzy Select Tool_ by clicking on **[<img src="images/photomon_fuzzy.png" width="5%">]** or by pressing **[U]**
+* Select _Fuzzy Select Tool_ by clicking on **[<img src="images/photomon_fuzzy.png" width="2%">]** or by pressing **[U]**
 * Click anywhere in the even background. This will select everything but the fragment
 * Now, invert this selection by pressing **[CTRL]** + **[I]**
 
@@ -51,13 +51,13 @@ at the top margin of the window
 * For this, select layer you would like to transform by clicking on the respective thumbnail image 
 in the layer bar to the right of the window
 * The main tools you will need to transform fragments are:
-	* The _Move Tool_ (**[<img src="images/photomon_move.png" width="5%">]** or **[M]**)
-	* The _Rotate Tool_ (**[<img src="images/photomon_rotate.png" width="5%">]** or **[Shift]** + **[R]**)
-	* The _Scale Tool_ (**[<img src="images/photomon_scale.png" width="5%">]** or **[Shift]** + **[T]**) - hold **[Shift]** to maintain aspect ratio
+	* The _Move Tool_ (**[<img src="images/photomon_move.png" width="2%">]** or **[M]**)
+	* The _Rotate Tool_ (**[<img src="images/photomon_rotate.png" width="2%">]** or **[Shift]** + **[R]**)
+	* The _Scale Tool_ (**[<img src="images/photomon_transf.png" width="2%">]** or **[Shift]** + **[T]**) - hold **[Shift]** to maintain aspect ratio
 
 ## 8) Add Description Label and Crop Photomontage
 * You can add a description label to indicate which fragments you have joined
-* For this, select _Text Tool_ (**[<img src="images/photomon_text.png" width="5%">]** or **[T]**)
+* For this, select _Text Tool_ (**[<img src="images/photomon_text.png" width="2%">]** or **[T]**)
 * Click where you want to add your label to the canvas
 * Type in the information you would like to give
 * Change font size and colour by first selecting what you have typed (**[CTRL]** + **[A]**)
