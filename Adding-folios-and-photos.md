@@ -1,5 +1,9 @@
 The simplest way is to add files is the file manager in NoSql Manager for MongoDB. Remember to check the "Write filenames without the paths."
 
+![](https://github.com/ElectronicBabylonianLiterature/generic-documentation/blob/master/upload_images_collection_name.png?raw=true)
+
+![](https://github.com/ElectronicBabylonianLiterature/generic-documentation/blob/master/upload_images_filenames_without_paths.png?raw=true)
+
 ## Photos
 
 Upload photos to the `photos` GridFS bucket. The filename must be in the form `<fragment number>.jpg`.
