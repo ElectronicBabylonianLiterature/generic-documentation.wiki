@@ -25,7 +25,7 @@ Upload photos to the `photos` GridFS bucket. The filename must be in the form `<
 
 - Add folios to fragments (adapt the script as needed):
 
-  ```
+  ```javascript
   function doit() {
       const folios = [
           { number: '001', accession: '', _id: 'BM.45657' },
@@ -56,7 +56,7 @@ Upload photos to the `photos` GridFS bucket. The filename must be in the form `<
 
 - Add record:
 
-  ```
+  ```javascript
   db.getCollection('fragments').updateMany(
       {
           'folios.name': 'WRM'
