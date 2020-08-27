@@ -4,6 +4,12 @@ The simplest way is to add files is the file manager in NoSql Manager for MongoD
 
 ![](https://github.com/ElectronicBabylonianLiterature/generic-documentation/blob/master/upload_images_filenames_without_paths.png?raw=true)
 
+Another option is to use `mongofiles` ([Download Mongo Database Tools](https://www.mongodb.com/try/download/database-tools)). The PowerShell script below will upload all `.jpg` files in the current folder.
+
+```
+ls *.jpg -file | % {mongofiles put  -h <HOST> -d ebl -u <USER NAME> -p <PASSWORD> /ssl /sslAllowInvalidCertificates --prefix <BUCKET> --type image/jpeg --replace $_.name}
+```
+
 ## Photos
 
 Upload photos to the `photos` GridFS bucket. The filename must be in the form `<fragment number>.jpg`.
