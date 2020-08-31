@@ -17,6 +17,7 @@
 - Use [Prettier](https://prettier.io) or [JavaScript Standard Style](https://standardjs.com/).
 - Stick to the [good parts](https://smile.amazon.de/JavaScript-Parts-Working-Shallow-Grain/dp/0596517742).
 - Consider using  statically typed alternative (e.g. [TypeScript](typescriptlang.org)).
+- Avoid [Common mistakes with React Testing Library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library).
 
 ## Python
 
