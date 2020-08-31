@@ -97,8 +97,9 @@ UrkHelSch2
 &cet.
 ```
 ##### 2.2.4.1 And What About the Script?
-As the script of a given tablet can almost always be deduced form the combination of provenance and period, information about the script (or ductus) is not included in the siglum.
-For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`
+As the script of a given tablet can be deduced form the combination of provenance and period, information about the script (or ductus) is not included in the siglum or the list of manuscripts.
+For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`. The Middle-Babylonian tablets from Aššur are to be treated similarly.
+Special cases like e.g. Late-Babylonian tablets that exhibit archaising sign forms, are not reflected in the siglum, but should be described in the notes to a given manuscript in the list of manuscripts.
 ##### 2.2.4.2 Disambiguator
 * Arabic numerals should be used to distinguish between multiple manuscripts from the same time and place (cf. example above).
 * Lower case letters should be used to indicate that manuscripts are part of the same physical tablet, if they don’t join directly.
