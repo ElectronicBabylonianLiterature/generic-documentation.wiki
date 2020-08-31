@@ -38,6 +38,7 @@ A version describes a distinguishable form of a composition within one of its de
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Babylon		`Bab`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Borsippa	`Bor`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cutha		`Cut`
+* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dilbat		`Dil`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Isin		`Isn`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kiš		`Kiš`
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Larsa		`Lar`
