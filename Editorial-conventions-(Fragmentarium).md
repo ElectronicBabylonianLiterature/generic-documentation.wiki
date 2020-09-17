@@ -42,6 +42,10 @@ the transliteration of cuneiform texts.
 
 11. **Use `@colophon` to mark the section containing the colophon (after the ruling).** [Addition, 01.2020]
 
+12. **Colophons should be added to the Colophon database ([here](https://gwi-fm1.gwi.uni-muenchen.de/fmi/webd/AsbCol), user name and password provided separately).** [Addition, 05.2020]
+
+13. **Tablets with interesting epigraphic features should be added to this list ([here](https://trello.com/c/fmxeDDGE)), so that they can be systematically tagged.** [Addition 09.2020]
+
 ## **Instructions to transcribe from Lambert’s papers**
 1.  Make references to tablets explicit. So, when Lambert writes “18973”, transliterate “K.18973” (always K followed by a period, “K.”)
 
