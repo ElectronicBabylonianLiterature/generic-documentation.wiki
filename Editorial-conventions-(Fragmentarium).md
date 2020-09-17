@@ -40,6 +40,8 @@ the transliteration of cuneiform texts.
 
 10. Document-oriented glosses (“scribal comments on the document including 10-marks, line-count summaries and asides such as he-pi₂”) should be enclosed in {(…)}, e.g. {(he-pi₂)}.
 
+11. **Use `@colophon` to mark the section containing the colophon (after the ruling).** [Addition, 01.2020]
+
 ## **Instructions to transcribe from Lambert’s papers**
 1.  Make references to tablets explicit. So, when Lambert writes “18973”, transliterate “K.18973” (always K followed by a period, “K.”)
 
