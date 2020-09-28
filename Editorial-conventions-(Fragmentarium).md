@@ -14,13 +14,13 @@ the transliteration of cuneiform texts.
 
 3.  For indented lines, use ($___$) (i.e., three underscores between dollar signs and parentheses) to Mark a blank space. Use in particular at the beginning of the line, avoid using it in the middle of the line.
 
-4.  If fragments have been identified and an absolute nummeration can be established on the basis of duplicates or joins, then give the absolute numerations in notes, but retain the relative numeration in the edition. Thus:
+4.  If fragments have been identified and an absolute numeration can be established on the basis of duplicates or joins, then give the absolute numerations in notes, but retain the relative numeration in the edition. Thus:
  4'. [... ku]l-ba-ni-iš
  \#note: 20
  5'. [...] UZU-MEŠ-šu
  \#note: 21
 
-1.  Capitals should be used only when it is clear that a certain sign is a logogram. Otherwise it may confuse the lemmatizer. For signs of uncertain reading, use non caps.
+1.  Capitals should be used only when it is clear that a certain sign is a logogram. Otherwise, it may confuse the lemmatizer. For signs of uncertain reading, use non-caps.
 
 2.  Avoid using slash for different readings of the same sign. ku/lu → OK, but **ku/tuš** → NO
 
@@ -69,3 +69,8 @@ the transliteration of cuneiform texts.
  6.     Indicate the type of publication in the drop-down list (Edition/Discussion/Copy/Photo).
  7.     If a publication cites particular lines, they should be indicated in the field “Lines Cited”.
  8.     The bibliography database is growing and does not necessarily contain the information of the relevant publication. In this case, a new entry needs to be generated in the Bibliography section of the website (link at the top of the page next to Fragmentarium). The simplest way to do this is to find a similar publication by the same author in the bibliography and then to copy the information that can be accessed by clicking the edit icon on the left side of the entry. The copied information should then be pasted into a new bibliography entry that you can create by clicking the “Create” button on the right side of the page in the bibliography section. Then adjust the information (change the title, year, page numbers etc.), and **remember to change the ID of the entry**. The easiest way to do this is to add characters to the existing ID (e.g. change from RN862 into RN862nn).
+## **Genres**
+ 1.     Genres are divided into five major groups: **Archival**, **Canonical**, **Technical**, **Monumental**, and **Other**. In the groups there are up to three levels of categorisation, e.g. CANONICAL > Literature > Monologue and Dialogue > Fables.
+ 2.     To add a genre classification to a tablet simply select the appropriate option from the drop-down menu under "Genres".
+ 3.     It is possible to add several genre classifications to one tablet.
+ 4.     If only the genre group that a text belongs to is known, just select one of the five groups from the drop-down menu.
