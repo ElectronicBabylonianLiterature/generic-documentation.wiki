@@ -46,9 +46,11 @@ the transliteration of cuneiform texts.
 
 13. **Tablets with interesting epigraphic features should be added to this list ([here](https://trello.com/c/fmxeDDGE)), so that they can be systematically tagged.** [Addition 09.2020]
 
-14. In the case of intralinear bilinguals sumerian and akkadian should each be transliterated in a separate line. To differentiate add 'a' and 'b' to the line number, so. e.g. 4a. %sum [transliteration of the Sumerian version] 4b. ($___$) [transliteration of the akkadian version].
+14. In the case of intralinear bilinguals sumerian and akkadian should each be transliterated in a separate line. To differentiate add `a` and `b` to the line number, so. e.g. 
+`4a. %sum [transliteration of the sumerian version]`  
+`4b. ($___$) [transliteration of the akkadian version]`
 
-15. If textcritical glosses don't repeat the antecedent in full the respective word needs to be supplied, e.g. er₂-ra : <(er₂)>-ta.
+15. If textcritical glosses don't repeat the antecedent in full the respective word needs to be supplied, e.g. `er₂-ra : <(er₂)>-ta`.
 
 ## **Instructions to transcribe from Lambert’s papers**
 1.  Make references to tablets explicit. So, when Lambert writes “18973”, transliterate “K.18973” (always K followed by a period, “K.”)
