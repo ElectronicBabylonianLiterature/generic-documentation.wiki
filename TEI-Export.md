@@ -12,4 +12,4 @@ contains the fragment's text split into line groups `<lg>` that contain lines `<
 The line groups group the fragment's line into segments defined by structural notes `<note>` (@-lines) that are shown (if available) at the beginning of the line group they define. Notes about the fragment's state ($-lines) are also presented as notes `<note>` within their respective line groups. A general note about the fragment is if available presented after the last line group as `<note>`.
 
 ### `<line>` and `<w>`
-Lines <line> are additionally numbered with a line-number that is contained in their `attribute n`. A line-number contains the fragment number followed by a "." and the respective line number. If available the word `<w>` will contain its respective lemmata as `lemma attributes`.
+Lines <line> are additionally numbered with a line-number that is contained in their `attribute n`. A line-number contains the fragment number followed by a "." and the respective line number. If available the word `<w>` will contain its respective lemmata in the `lemma attribute`.
