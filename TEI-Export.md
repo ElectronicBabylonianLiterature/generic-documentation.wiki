@@ -9,4 +9,7 @@ contains relevant meta-information such as the fragment's title `<title>`contain
 
 ### `<body>`
 contains the fragment's text split into line groups `<lg>` that contain lines `<line>` which contain the respective words `<w>`.
-The line groups group the fragment's line into segments defined by structural notes `<note>` (@-lines) that are shown (if available) at the beginning of the line group they define. 
+The line groups group the fragment's line into segments defined by structural notes `<note>` (@-lines) that are shown (if available) at the beginning of the line group they define. Notes about the fragment's ($-lines) are also presented as notes `<note>` within their respective line groups. A general note to the fregmant is if available presented after the last line group as `<note>`.
+
+### `<line>` and `<w>`
+Lines <line> are additionally numbered with a line number that is contained in their attribute "n". A line number contains of the fragment number followed by a "." and the respective line number. If available a word ´<w>´ will contain it's respective lemma in the "lemma" attribute.
