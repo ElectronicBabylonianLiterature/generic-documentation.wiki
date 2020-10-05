@@ -5,7 +5,7 @@ The [TEI XML](https://tei-c.org/) Export feature of EBL creates a TEI XML [P5](h
 The general structure of the XML contains a `<teiHeader>` as well as a `<text>` and contained `<body>` section.
 
 ### `<teiHeader>` 
-contains relevant meta-information such as the fragment's title `<title>`containing the fragment number, a publication statement `<publicationStmt>` containing the location/collection in which the fragment is published as well as brief source description `<sourceDesc>`  that contains a description of the source (the original fragment) from which the downloaded digital text is derived. 
+contains relevant meta-information such as the fragment's title `<title>`containing the fragment number, a publication statement `<publicationStmt>` containing the location/collection in which the fragment is published as well as a brief source description `<sourceDesc>`  that contains a description of the source (the original fragment) from which the downloaded digital text is derived. 
 
 ### `<body>`
 contains the fragment's text split into line groups `<lg>` that contain lines `<line>` which contain the respective words `<w>`.
