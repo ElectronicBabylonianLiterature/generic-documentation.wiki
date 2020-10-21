@@ -4,7 +4,7 @@
 
 - Write [clean code](https://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882). Use linters and analysers to find code smells.
 - Use up to date technologies. E.g. Python 3 instead of Python 2.
-- Use a deterministic package manager. E.g. [yarn](https://yarnpkg.com/lang/en/) or [pipenv](https://docs.pipenv.org/).
+- Use a deterministic package manager. E.g. [yarn](https://yarnpkg.com/lang/en/), [poetry](https://python-poetry.org/), or [pipenv](https://docs.pipenv.org/).
 - Write tests for your code. Test Driven Development is recommended but not mandatory. There is no hard requirement for code coverage but it should improve over time.
 - Prefer a single branch workflow. If branches are needed use [GitHub Flow](https://guides.github.com/introduction/flow/).
 - Implement a proper domain model. Avoid passing data around in dictionaries.
