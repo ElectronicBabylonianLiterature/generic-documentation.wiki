@@ -7,8 +7,10 @@
 
 
 ## 1 Basic Concepts and Terminology
-### 1.1 Fragment
+### 1.0 Fragment
 A fragment is an inscribed physical artifact, usually a part of a clay tablet. Fragments are edited in the [Fragmentarium](https://www.ebabylon.org/fragmentarium), especially if they haven’t been published and assigned yet.
+### 1.1 Category
+tba. In eBL: 1. Narrative Poetry; 2. Monologue and dialogue literature; 3. Literary Hymns and Prayers
 ### 1.2 Composition
 tba
 ### 1.3 Manuscript
@@ -24,7 +26,7 @@ Is a property of a composition, not of a single manuscript. It pertains to a dis
 #### 2.1.3 Version
 A version describes a distinguishable form of a composition within one of its developmental stages. To distinguish between versions is particularly important when dealing with the fluidity of textual traditions in the Old-Babylonian period.
 #### 2.1.4 Summary of the Nesting of Categories
-`composition > stage > version > chapter > manuscript` 
+`category > composition > stage > version > chapter > manuscript` 
 ### 2.2 Information Pertaining to the Manuscripts
 #### 2.2.1 Provenance
 * Assyria		`Assa`
