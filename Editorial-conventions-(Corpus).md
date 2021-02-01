@@ -243,7 +243,7 @@ If the same line is attested more then once within the same composition or it ap
 tba
 ####  3.3.7 Some Special Cases and Recurring Questions
 * *tiāmtu* with case inflexion instead of *tiāmat* (cf. Borger _OrNS_ 77 (2008) 272 (Rez. Talon SAACT 4))
-* The divine name *anum* should be transcribed as *anu* but transliterated as *a-num* or *a-nim*, as the sign NUM is never used to write /nu/.
+* The divine name *ānum* should be transcribed as *ānu* (with long *ā*, see Edzard, *Sumerian Grammar* [2003] p. 13; since it appears in the last position of the verse, e.g. in *Ee* I 105) but transliterated as *a-num* or *a-nim*, as the sign NUM is otherwise hardly ever used to write /nu/.
 * Don’t decline names, unless the cases are clearly marked in the respective spellings (e.g. *ap-sa-a*).
 * Avoid genitive in /e/ except for Assyrian tablets
 * *qereb*, not *qirib*
