@@ -8,7 +8,7 @@
 
 ## 1 Basic Concepts and Terminology
 ### 1.0 Fragment
-A fragment is an inscribed physical artifact, usually a part of a clay tablet. Fragments are edited in the [Fragmentarium](https://www.ebabylon.org/fragmentarium), especially if they haven’t been published and assigned yet.
+A fragment is an inscribed physical artefact, usually a part of a clay tablet. Fragments are edited in the [Fragmentarium](https://www.ebabylon.org/fragmentarium), especially if they haven’t been published and assigned yet.
 ### 1.1 Category
 tba. In eBL: 1. Narrative Poetry; 2. Monologue and dialogue literature; 3. Literary Hymns and Prayers
 ### 1.2 Composition
@@ -77,7 +77,7 @@ For the dates given cf. Frahm 2013.
 * &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parthian (141 BC-ca. 100 CE)	`Par`
 * Uncertain				`Unc`
 ##### 2.2.2.1 Early or Late?
-For some of the periods (`OB`, `MB`, `MA`, `NA`, `LB`) there is the option to specify, if a manuscript seemingly stems from the beginning or the end of a given period. This indication is not meant to be definitve, but rather functions as a flag for tablets where further paleographical (&cet.) research could yield interessting results. 
+For some of the periods (`OB`, `MB`, `MA`, `NA`, `LB`) there is the option to specify if a manuscript seemingly stems from the beginning or the end of a given period. This indication is not meant to be definitive, but rather functions as a flag for tablets where further paleographical (&cet.) research could yield interesting results. 
 #### 2.2.3 Tablet Type Typology
 * Library	ø (Nothing)
 * School	`Sch`
@@ -100,17 +100,17 @@ UrkHelSch2
 &cet.
 ```
 ##### 2.2.4.1 And What About the Script?
-As the script of a given tablet can be deduced form the combination of provenance and period, information about the script (or ductus) is not included in the siglum or the list of manuscripts.
+As the script of a given tablet can be deduced from the combination of provenance and period, information about the script (or ductus) is not included in the siglum or the list of manuscripts.
 For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`. The Middle-Babylonian tablets from Aššur are to be treated similarly.
 Special cases like e.g. Late-Babylonian tablets that exhibit archaising sign forms, are not reflected in the siglum, but should be described in the notes to a given manuscript in the list of manuscripts.
 ##### 2.2.4.2 Disambiguator
 * Arabic numerals should be used to distinguish between multiple manuscripts from the same time and place (cf. example above).
-* Lower case letters should be used to indicate that manuscripts are part of the same physical tablet, if they don’t join directly.
+* Lower case letters should be used to indicate that manuscripts are part of the same physical tablet if they don’t join directly.
 ###### Example
 `Rm 2, 494 (+) 1882-05-22, 0541`: 
 `Rm 2, 494` becomes `NinNA1a` and 
 `1882-05-22, 0541` becomes `NinNA1b`. 
-* Note that indirectly joining parts of a manuscripts are transliterated in separate lines, each with its specific line count. 
+* Note that indirectly joining parts of a manuscript are transliterated in separate lines, each with its specific line count. 
 * Join drawings and visualisations of reconstructed multi-part manuscripts will be added in the future.
 ##### 2.2.4.3 Tablet Series and Catchlines
 In a multi-tablet composition tablets containing catchlines should be assigned a `Quo`-Siglum in the edition of the chapter that the catchline refers to. So if e.g. `NinNA1` would be a manuscript of SB Gilg. II and contained a catchline that refers to SB Gilg. III, it should have `NinNAQuo1` as its siglum in the edition of SB Gilg. III.
@@ -125,20 +125,20 @@ The format of the museum and accession numbers should follow the conventions tha
 * BM → `BM.`
 * Don’t use leading zeros.
 * BM accession numbers are given as 1889,0426.165 (without any prefixes).
-* If there is a museum and an accession number the museum number suffices.
+* If there are a museum and an accession number the museum number suffices.
 ## 3 Edition
 ### 3.1 Editorial Principles
 The editions prepared within the framework of the eBL-project are both critical and diplomatic: Diplomatic because every textual withness is transliterated with as little editorial intervention as possible; critical because the score transliteration is accompanied by a normalised version of the respective line that results from the critical-comparative activity of the editor and doesn’t have to agree with any particular manuscript or with the version attested by the majority of the witnesses.
 #### 3.1.1 *Recensio* and *Emendatio*
-The method by which a normalised version is deduced from the positive manuscript evidence (*recensio*) is neither stemmatological, nor following the *Leithandschriftenprinzip*, but eclectic: Readings are drawn from all the manuscripts available and their selection is based on the critics evaluation of the internal and external evidence at hand. As opposed to Lambert, who outlined his model of eclectic reconstrution in his *Babylonian Creation Myth* (pp. 9–10), the version deduced from the positive manuscript evidence can and shall be subjected to the critics corrections (*emendatio*). The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the apparatus to the normalised line, if they demand a diffrent translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below).
-As the normalised line is conceptualised as a means of communication with the reader – making e.g. the grammatical analysis of a given line apparent – and not as the representation of an original or archetype, this approach seems justified. It also has the advantage that the noramlised version is linguistically uniform and not a mixture of all the diffrent flavours (assyrian, late babylonian &cet.) of Standard Babylonian. The latter is inevitably the case if a critic refrains from *emendatio*.
+The method by which a normalised version is deduced from the positive manuscript evidence (*recensio*) is neither stemmatological, nor following the *Leithandschriftenprinzip*, but eclectic: Readings are drawn from all the manuscripts available and their selection is based on the critics' evaluation of the internal and external evidence at hand. As opposed to Lambert, who outlined his model of eclectic reconstruction in his *Babylonian Creation Myth* (pp. 9–10), the version deduced from the positive manuscript evidence can and shall be subjected to the critics' corrections (*emendatio*). The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below).
+As the normalised line is conceptualised as a means of communication with the reader – making e.g. the grammatical analysis of a given line apparent – and not as the representation of an original or archetype, this approach seems justified. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different flavours (assyrian, late babylonian &cet.) of Standard Babylonian. The latter is inevitably the case if a critic refrains from *emendatio*.
 ### 3.2 Score
 #### 3.2.1 Siglum and Line Count
-Every line of transliteration is preceded by the manuscript siglum and an exact identification of the lines of tablet that are being transliterated.
+Every line of transliteration is preceded by the manuscript siglum and exact identification of the lines of tablet that are being transliterated.
 ##### 3.2.1.1 Schema
 `SIGLUM+SPACE(+SIDE+SPACE)+LINE_OF_TABLET+FULL_STOP+SPACE+TRANSLITERATION`
  * ( ) contains Elements that are optional
-* +-sign only used to conect elements of the schema and to be disregarded in the actual transliteration
+* +-sign only used to connect elements of the schema and to be disregarded in the actual transliteration
 * CAPS are used to mark variables
 * For a specification of the variables see below. 
 ##### Example
@@ -146,15 +146,15 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 ##### 3.2.1.2 Side
 ###### Obverse and Reverse
 * Use `o` for obverse, `r` for reverse.
-* If it cannot be determined  to which side of a tablet a transliterated line belongs, the indication of the side is simply left out.
+* If it cannot be determined to which side of a tablet a transliterated line belongs, the indication of the side is simply left out.
 ###### Columns
 * Use  `i`, `ii`, `iii` &cet for columns. See the documentation [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). 
-* As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is now need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, as e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
+* As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is no need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, like e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
 ##### 3.2.1.3 Lines of Tablet
 * Use arabic numerals. 
 * Add `'` to the line number, if the first line of a tablet or column is not preserved. 
 ###### 1 Line of Text in Multiple Lines of Tablet
-* If a line of text is spread over multiple lines of tablet give the first and the last line of tablet and put a hyphen inbetween (e.g. `1-3`).
+* If a line of text is spread over multiple lines of tablet give the first and the last line of tablet and put a hyphen in between (e.g. `1-3`).
 *  The linebreaks should be indicated with a `|`.
 ###### Multiple Lines of Text in 1 Line of Tablet
 * Add lower case letters (`a`, `b`, `c` &cet.) to the line number if a line of tablet contains more than one line of text. 
@@ -174,7 +174,7 @@ Every line of transliteration is preceded by the manuscript siglum and an exact 
 * In the normalisation the word or words that are indicated by `KIMIN` are to be put in round brackets.
 * If one of the manuscripts spells out what another abbreviates with `KIMIN`, no brackets are needed.
 ##### 3.2.2.2 Broken Parts and Supplied Text
-* If a word is partly preseverd the spelling of the broken part is to be supplied. It should be avoided to give several options for a spelling, like `šu/šu₂` or `tu/tu₂/tu₄/ta/ta₂/ta₃/...` &cet.
+* If a word is partly preserved the spelling of the broken part is to be supplied. It should be avoided to give several options for a spelling, like `šu/šu₂` or `tu/tu₂/tu₄/ta/ta₂/ta₃/...` &cet.
 * If a line is partly broken off, it should be indicated how many signs are lost by putting the respective number of `x`-signs between square brackets, e.g. `[x x x] e-liš la na-bu-u₂ ša₂-ma-mu`
 * Don’t use `[...]`, unless there is no other option (e.g. variant lines, that are only partially preserved, commentaries that are only preserved in a single partly preserved manuscript &cet.).
 * The estimation of the size of a gap or part that is broken off should always be indicated by the respective number of `x`-signs between square brackets.
@@ -187,7 +187,7 @@ See the documentation of the **strict $-line conventions for states** [here](htt
 *  `$ (end of side/column)` to be put at the end of the last line of a side or column
 ###### Erasures
 -   `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°` (see grammar [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#text-lines))
--   There is no need to combine the mark-up of erased signs with the mark-up of superfluos signs (`<<KA>>`).
+-   There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
 ###### Ligatures
 -  Ligatures are transliterated in the conventional way by putting a `+`-sign between the respective signs, e.g. `{d}+en-lil₂`
 ###### Ink Dots in the Amarna Manuscripts
