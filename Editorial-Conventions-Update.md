@@ -4,9 +4,9 @@ The first part of this document explains and defines key concepts and elements o
 ## Table of Contents
 [1 Basic Concepts, Definitions, and Terminology](#1-Basic-Concepts,-Definitions,-and-Terminology)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.0 Overview](#10-overview)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#1.1-Corpus)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.2 Category  
-&nbsp;&nbsp;&nbsp;&nbsp;1.3 Composition  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#11-corpus)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Category](#12-category)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3 Composition](#13-composition)
 &nbsp;&nbsp;&nbsp;&nbsp;1.4 Stage  
 &nbsp;&nbsp;&nbsp;&nbsp;1.5 Version  
 &nbsp;&nbsp;&nbsp;&nbsp;1.6 Chapter  
@@ -190,16 +190,16 @@ For some of the periods (`OB, MB, MA, NA, LB`) there is the option to specify if
 As the script of a given tablet can be deduced from the combination of Provenance and Period. Information about the script (or ductus) is not included in the siglum or the List of Manuscripts. For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`. The Middle-Babylonian tablets from Aššur are to be treated similarly. Special cases like e.g. Late-Babylonian tablets that exhibit archaising sign forms, are not reflected in the siglum but should be described in the notes to a given Manuscript in the List of Manuscripts.
 
 ## 1.9 Manuscript Lines
-Manuscript Lines are assigned to a Line of Text. They consist of a line number and transliterated text respective to the lines of a tablet that contain a Line of Text. The transliteration should follow the eBL-ATF conventions that also apply to the Fragmentarium, see the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md).
+Manuscript Lines are assigned to a Line of Text. They consist of a line number and transliterated text respective to the lines of a tablet that contain a Line of Text. The transliteration should follow the eBL-ATF conventions that also apply to the Fragmentarium, see the formal definition [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md).
 
 ### 1.9.1 Material and Structural Features (`$`-lines)
-Information about the state of preservation, rulings, or the beginning and end of excerpts can be linked to a Manuscript Line, see the definition of the $-lines and cf. here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines-1). 
+Information about the state of preservation, rulings, or the beginning and end of excerpts can be linked to a Manuscript Line, see the definition of the $-lines and cf. [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines-1). 
 
 ### 1.9.2 Paratextual and Discoursive Features (`@`-lines)
-Information about different structural components of a manuscript's text, like e.g. a date, colophon, or freely set demarcations of discourse units can be linked to a Manuscript Line, see the definition of @-lines(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines).
+Information about different structural components of a manuscript's text, like e.g. a date, colophon, or freely set demarcations of discourse units can be linked to a Manuscript Line, see the definition of [@-lines](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines).
 
 ### 1.9.3 Notes (`#note:`)
-Notes can be added to Manuscript Lines and Lines of Text. Notes allow for emphasis in formatting, transliteration of Sumerian and Akkadian and bibliographical references, see the formal definition of Note Lines here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#note-lines).
+Notes can be added to Manuscript Lines and Lines of Text. Notes allow for emphasis in formatting, transliteration of Sumerian and Akkadian and bibliographical references, see the formal definition of Note Lines [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#note-lines).
 
 ## 1.10 Fragment
 A Fragment is an inscribed physical artefact, usually a part of a clay tablet. Fragments are edited in the Fragmentarium, especially if they haven’t been published and assigned yet.
@@ -250,7 +250,7 @@ The edition proper of every Composition will be accompanied by an introductory p
 Every line of transliteration is preceded by the Manuscript siglum and exact identification of the Manuscript Lines that are being transliterated. Line number and transliteration are separated by a full stop and a space.
 
 ### 2.3.1 Sides and Columns
-Use `o` for obverse, `r` for reverse. If you cannot determine to which side of a Manuscript with only one side preserved a line belongs, the indication of the side can be left blank. If a line is written entirely on one of the edges of the Manuscript use one of the following designations (and see here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels)):
+Use `o` for obverse, `r` for reverse. If you cannot determine to which side of a Manuscript with only one side preserved a line belongs, the indication of the side can be left blank. If a line is written entirely on one of the edges of the Manuscript use one of the following designations (and see [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels)):
 
 |Abbreviation | Description |
 |----|:---|
@@ -260,10 +260,10 @@ Use `o` for obverse, `r` for reverse. If you cannot determine to which side of a
 | `r.e.` | right edge |
 | `t.e.` | top edge |
 
-For columns use lower case roman numerals like `i, ii, iii, iv`, cf. the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is no need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, like e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
+For columns use lower case roman numerals like `i, ii, iii, iv`, cf. the formal definition [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is no need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, like e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
 
 ### 2.3.2 Line Numbers
-The numbering of Manuscript Lines on a side or in a column follows the same conventions as the strict numbering of Lines of Text, cf. Lines of Text above and the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). Use arabic numerals, prefixes (`a+, b+, ...`) to deal with lacunae, ranges, a suffixed prime if the first line of a manuscript is not preserved, and suffixed disambiguators (`a, b, c`) where needed.
+The numbering of Manuscript Lines on a side or in a column follows the same conventions as the strict numbering of Lines of Text, cf. Lines of Text above and the formal definition [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). Use arabic numerals, prefixes (`a+, b+, ...`) to deal with lacunae, ranges, a suffixed prime if the first line of a manuscript is not preserved, and suffixed disambiguators (`a, b, c`) where needed.
 
 ### 2.3.3 One Line of Text in Multiple Manuscript Lines
 If a Line of Text is spread over multiple Manuscript Lines use a number range. Don't use `1f.`, `1seq.`, but `1-2`. The line breaks between words should be indicated with a `|`, for linebreaks within a word us `;`.
@@ -282,10 +282,10 @@ If a line is partly broken off, it should be indicated how many signs are lost b
 The annotation `$ single ruling` and `$ double ruling` for rulings on a Manuscript should be placed at the end of the Manuscript line that precedes the ruling, cf. also the formal definition of `$`-lines.
 
 ### 2.4.3 Erasures
-The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°`, cf. the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
+The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°`, cf. the formal definition [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
 
 ### 2.4.4 Ink Dots in the Armana Manuscripts
-To transliterate the punctuation in the Manuscripts from Amarna use the Unicode character U+2022 “•” (see here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#non-normalized-text)). The same set of flags (`#, !, ?, *`) and brackets (`[ ], ( ), °\°`) applicable to cuneiform signs can also be applied to the bullet. If an ink dot is placed above a cuneiform sign on the tablet, the bullet documenting the ink dot in the transliteration follows the respective sign.
+To transliterate the punctuation in the Manuscripts from Amarna use the Unicode character U+2022 “•” (see [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#non-normalized-text)). The same set of flags (`#, !, ?, *`) and brackets (`[ ], ( ), °\°`) applicable to cuneiform signs can also be applied to the bullet. If an ink dot is placed above a cuneiform sign on the tablet, the bullet documenting the ink dot in the transliteration follows the respective sign.
 
 ### 2.4.5 Preserved Edges
 The annotation `$ end of side` and `$ end of column` for the preserved edges is to be put at the end of the last line of a side or column.
