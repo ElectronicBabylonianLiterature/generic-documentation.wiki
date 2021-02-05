@@ -79,6 +79,7 @@ A Corpus is a group of [Compositions](#1.3-composition) with shared generic char
 | `R` | Royal Inscriptions|
 
 The Compositions of a corpus are grouped in Categories.
+
 ## 1.2 Category
 The Compositions of a Corpus can be arranged in groups according to a set of shared characteristics chosen by the editor. These characteristics can be e.g. ancient designations, literary form etc.  Each Category is referenced by a Roman numeral. The compositions of the Literature Corpus are divided into four Categories. 
 
@@ -99,6 +100,7 @@ A Stage is a subgroup of texts of a Composition. It is not a property of a singl
 
 ## 1.5 Version
 A Version describes a distinguishable form of a Composition within one of its Stages. The designation of Versions is free. To distinguish between Versions is particularly important when dealing with the fluidity of textual traditions in the Old-Babylonian period.
+
 ## 1.6 Chapter
 Technically Chapters are sequences of words arranged in Lines of Text. Conceptually, a Chapter is a coherent and in most cases dependant part of a Composition. The division of a Composition into Chapters should follow ancient conventions (_ṭuppu_, _nisḫu_, _pirsu_ etc.) wherever possible (classification: `Ancient`). If no ancient division into Chapters is known Chapters can be used to establish a conventional order among the parts of a Composition (classification: `Modern`).  
 
@@ -107,12 +109,12 @@ The designation of chapters is free. Depending on the particularities of a given
 Manuscripts (cf. Manuscripts) are assigned to Chapters as textual witnesses.
 
 ## 1.7 Lines of Text
-A sequence of Lines of Text constitutes a Chapter of a Composition. Each Line of Text consists of a line number and some transcribed text (normalised text). Optional elements are the indication of Parallel Lines, an Apparatus with textual variants, and Notes. Line numbers can be strict or loose (loose line numbers are not implemented yet), cf. the formal definition. Strict numbers allow for ranges (`1–4`), the representation of lacunae in the sequence  (`1, 2, 3, a+1, a+2, b+1, b+2 ...`), disambiguation (`1a, 1b, 1c, ...`) and the addition of a prime (`1ʹ`).  
+A sequence of Lines of Text constitutes a Chapter of a Composition. Each Line of Text consists of a line number and some transcribed text (normalised text). Optional elements are the indication of Parallel Lines, an Apparatus with textual variants, and Notes. Line numbers can be strict or loose (loose line numbers are not implemented yet), cf. the [formal definition](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#text-lines). Strict numbers allow for ranges (`1–4`), the representation of lacunae in the sequence  (`1, 2, 3, a+1, a+2, b+1, b+2 ...`), disambiguation (`1a, 1b, 1c, ...`) and the addition of a prime (`1ʹ`).  
 Once fully implemented the flexible line numerals will be able to meet all kinds of editorial needs.  
 Manuscript Lines are assigned to Lines of Text and contain the textual data that their reconstruction is based on.
 
 ## 1.8 Manuscript
-A Manuscript is a Fragment (cf. fragment) that has properly been identified as a textual witness of a Composition. Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a Corpus. In the future tablets edited as Manuscripts of a Corpus will be automatically extracted and put in the Fragmentarium. Each Manuscript has the following properties: Provenance, Period, Type. The bibliographical information for each Manuscript can be added in the List of Manuscripts.
+A Manuscript is a Fragment (cf. fragment) that has properly been identified as a textual witness of a Composition. Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a Corpus. In the future tablets edited as Manuscripts of a Corpus will be automatically extracted and put in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Each Manuscript has the following properties: Provenance, Period, Type. The bibliographical information for each Manuscript can be added in the List of Manuscripts.
 ### 1.8.1 Provenance
 | Region | Place | Siglum |
 |--------|-------|--------|
