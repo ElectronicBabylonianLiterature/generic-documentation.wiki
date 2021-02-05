@@ -1,6 +1,6 @@
 # Conventions for eBL-Corpus Editions
 ## How to use this document?
-The first part of this document explains and defines key concepts and elements of the eBL Corpus Editor. Part 2 explains how these elements should be used when editing with eBL. Elements defined in Part 1 are capitalised throughout the entire document. A basic knowledge of eBL-ATF is required. 
+The first part of this document explains and defines key concepts and elements of the eBL Corpus Editor. Part 2 explains how these elements should be used when editing with eBL. Elements defined in Part 1 are capitalised throughout the entire document. A basic knowledge of [eBL-ATF](https://github.com/ElectronicBabylonianLiterature/generic-documentation/wiki/eBL-ATF-and-other-ATF-flavors) is required. 
 ## Table of Contents
 [1 Basic Concepts, Definitions, and Terminology](#1-Basic-Concepts,-Definitions,-and-Terminology)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.0 Overview](#1.0-Overview)  
