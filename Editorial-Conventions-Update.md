@@ -59,7 +59,7 @@
 2.7.3 Critical Apparatus
 2.7.4 Parallel Lines
 2.7.5 Scansion  
-[2.8 Add Bibliographical References](#2.8-Add-Bibliographical-References)
+[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)
 
 # 1 Basic Concepts, Definitions, and Terminology
 ## 1.0 Overview
