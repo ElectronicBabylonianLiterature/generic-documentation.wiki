@@ -7,8 +7,8 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#11-corpus)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2 Category](#12-category)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 Composition](#13-composition)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.4 Stage  
-&nbsp;&nbsp;&nbsp;&nbsp;1.5 Version  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4 Stage](#14-stage)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5 Version](#15-version)  
 &nbsp;&nbsp;&nbsp;&nbsp;1.6 Chapter  
 &nbsp;&nbsp;&nbsp;&nbsp;1.7 Lines of Text  
 &nbsp;&nbsp;&nbsp;&nbsp;1.8 Manuscript  
@@ -325,13 +325,13 @@ If you encounter a wrong sequence of signs on a tablet, transliterate them in th
 ### 2.5.1 Principles of Textual Criticism
 The editions prepared within the framework of the eBL-project are both critical and diplomatic: Diplomatic because every textual withness is transliterated with as little editorial intervention as possible; critical because the score transliteration is accompanied by a normalised version of the respective line that results from the critical-comparative activity of the editor and doesn’t have to agree with any particular manuscript or with the version attested by the majority of the witnesses. The method by which a normalised version is deduced from the positive manuscript evidence (_recensio_) is neither stemmatological, nor following the _Leithandschriftenprinzip_, but eclectic: Readings are drawn from all the manuscripts available and their selection is based on the editor’s evaluation of the internal and external evidence at hand. As opposed to Lambert, who outlined his model of eclectic reconstruction in his _Babylonian Creation Myth_ (pp. 9–10), the version deduced from the positive manuscript evidence can and shall be subjected to the editor’s corrections (_emendatio_).
 
-The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the Apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below). The normalised line is conceptualised as an intermediary step between the transliteration and the translation, and thus as a means of making exegetical options apparent to the reader – e.g. the grammatical analysis of a given line –, and not as the representation of an original or archetype. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different dialects (Assyrian, Late Babylonian etc.) occurring in manuscripts of Standard Babylonian literature. The latter is inevitably the case if an editor refrains from emendatio.
+The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the Apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below). The normalised line is conceptualised as an intermediary step between the transliteration and the translation, and thus as a means of making exegetical options apparent to the reader – e.g. the grammatical analysis of a given line –, and not as the representation of an original or archetype. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different dialects (Assyrian, Late Babylonian etc.) occurring in manuscripts of Standard Babylonian literature. The latter is inevitably the case if an editor refrains from _emendatio_.
 
 ### 2.5.2 Normalisation
-In general, the normalisation is to be understood as a phonemic representation of a line and not as its phonetic rendering. If a part of a line can’t be reconstructed, this is indicated by putting … in the normalisation. Always use lower case letters, even for names.
+In general, the normalisation is to be understood as a phonemic representation of a line and not as its phonetic rendering. If a part of a line can’t be reconstructed, this is indicated by putting `…` in the normalisation. Always use lower case letters, even for names.
 
 ### 2.5.3 Grammer and Lexicon
-Word forms should be in concordance with the eBL-CDA. In difficult cases a justified deviation from this rule is possible. With regards to Grammar, _GAG_³ applies.
+Word forms should be in concordance with the eBL-CDA. In difficult cases a justified deviation from this rule is possible. With regards to Grammar, _GAG_ ³ applies.
 
 ### 2.5.4 Some Special Cases and Recurring Questions
 * _tiāmtu_ with case inflexion instead of _tiāmat_ (cf. Borger _OrNS_ 77 (2008) 272 (Rez. Talon SAACT 4))
@@ -343,7 +343,7 @@ Word forms should be in concordance with the eBL-CDA. In difficult cases a justi
 * For the normalisation of I-_w_ preterite forms we use the short and not the long forms, so _ubil_, not _ūbil_ (pace v.Soden, with Huehnergard “Three Notes on Akkadian Morphology,” _Fs Lambdin_ (1987) 191–193).
 * Vetitive particle should be put as ai following the eBL-_CDA_
 * _igigû/î_ and _anunakkū/ī_ in accordance with the eBL-_CDA_
-* ayyu „which“, not ayyû
+* _ayyu_ „which“, not ayyû
 
 ## 2.6 Reconstruct a Standard Spelling
 The special Provenance Standard Text (`Std`) allows for the creation of a virtual archetypal manuscript. Put at the top of the score of manuscript lines, Standard Text Manuscripts thus enable the reconstruction of a standard spelling. Other than the normalisation the reconstruction of a standard spelling is an optional element of eBL-editions.
@@ -368,7 +368,7 @@ Once implemented, the process of grammatical annotation and Position of Speech-t
 If the same line is attested more then once within the same composition or it appears unchanged in a different composition this should be indicated after the normalisation after the apparatus entries in accordance with the following schema: `// Genre Category.Index (Stage) (Version) (Chapter_Number) Line_Number` e.g `// L I.2 I 158` (= Literature, Category I, Index 2, Chapter I, line 158) or `// L I.4 SB VII 23–123`.
 Chapter, Version and Stage must only be given if a composition has more than one Chapter, Version, or Stage.  
 If a parallel line shows substantial variation in comparison to the respective line of the text being edited, this fact should be indicated by a cf. after `//`, e.g. `// cf. L I.4 OB II 3`.  
-Links to the Fragmentarium are also possible, using `// F Fragmentarium_id (&d) (surface) Line_Number, e.g. `// F K.12341 o` . `&d` ("and duplicates") and `surface` are facultative. The latter follows the standard abbreviations for ATF Labels.  
+Links to the Fragmentarium are also possible, using `// F Fragmentarium_id (&d) (surface) Line_Number`, e.g. `// F K.12341 o`. `&d` ("and duplicates") and `surface` are facultative. The latter follows the standard abbreviations for ATF Labels.  
 To indicate a parallel to a composition that is neither part of the corpus nor present through manuscripts in the Fragmentarium (as e.g. Sumerian Adapa) use the following scheme: `// (descriptive_name line_number)`. The round brackets are there to indicate that the reference is not a hyperlink. The descriptive name chosen for a composition and the edition according to which the composition is cited is to be noted in the introduction to the eBL-edition.
 
 ### 2.7.5 Scansion
@@ -377,7 +377,7 @@ Follow the rules outlined by Lambert _Babylonian Creation Myth_ (2013) 17–34 a
 ### 2.8 Add Bibliographical References and Notes
 Notes can be added to Lines of Text and Manuscript Lines. Commentary in Notes should, in general, be kept to the necessary minimum. For the correct formatting see Bibliographical References above. The text surrounding the bibliographical reference in a note is free text. So abbreviations like `cf.`, `see`. can be used if needed. Once processed the references will be displayed as Author, Year: Pages. The name of the author can not be suppressed.
 
-### 2.9 Canonical Example
+### 2.9 Canonical Examples
 ```
 41'. uballaṭ | marṣa || ša ubburūš | liʾbu
 	UrkHel1 r 7a. u₂-bal-laṭ GIG ša₂ ub-bu-ru-uš li-bi $(line continues)
