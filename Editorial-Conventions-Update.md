@@ -2,65 +2,65 @@
 ## How to use this document?
 ## Table of Contents
 [1 Basic Concepts, Definitions, and Terminology](#1-Basic-Concepts,-Definitions,-and-Terminology)  
-&nbsp;&nbsp;[1.0 Overview](#1.0-Overview)  
-&nbsp;&nbsp;[1.1 Corpus](#1.1-Corpus)  
-1.2 Category
-1.3 Composition
-1.4 Stage
-1.5 Version
-1.6 Chapter
-1.7 Lines of Text
-1.8 Manuscript
-1.8.1 Provenance
-1.8.2 Period
-1.8.3 Type
-1.8.4 Script
-1.9 Manuscript Lines
-1.9.1 Material and Structural Features ($-lines)
-1.9.2 Paratextual and Discoursive Features (@-lines)
-1.9.3 Notes (#note:)
-1.10 Fragment
-1.11 Bibliographical References
-2 Editing with eBL
-2.1 Structure a Corpus
-2.2 Prepare the Edition of a Composition
-2.2.1 Create a List of Manuscripts
-2.2.2 Format Museum and Accession Numbers
-2.2.3 Set Sigla in the List of Manuscripts
-2.2.5 Deal with Tablet Series and Catchlines
-2.2.4 Add Bibliography and Notes
-2.2.5 Write an Introduction
-2.3 Reference Manuscript Lines
-2.3.1 Sides and Columns
-2.3.2 Line Numbers
-2.3.3 One Line of Text in Multiple Manuscript Lines
-2.3.4 Multiple Lines of Text in One Manuscript Line
-2.4 Transliterate Manuscript Lines
-2.4.1 Broken Parts and Supplied Text
-2.4.2 Rulings
-2.4.3 Erasures
-2.4.4 Ink Dots in the Armana Manuscripts
-2.4.5 Preserved Edges
-2.4.6 Beginning and End of Excerpts
-2.4.7 Ligatures
-2.4.8 Logogramms
-2.4.9 Variants of KAM
-2.4.10 KIMIN
-2.4.11 Editorial Annotations and Interventions
-2.5 Reconstruct the Lines of Text
-2.5.1 Principles of Textual Criticism
-2.5.2 Normalisation
-2.5.3 Grammer and Lexicon
-2.5.4 Some Special Cases and Recurring Questions
-2.6 Reconstruct a Standard Spelling
-2.7 Analyse and Annotate
-2.7.1 Lemmatisation
-2.7.2 POS-Tagging
-2.7.3 Critical Apparatus
-2.7.4 Parallel Lines
-2.7.5 Scansion  
-[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)
-
+&nbsp;&nbsp;&nbsp;&nbsp;[1.0 Overview](#1.0-Overview)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#1.1-Corpus)  
+&nbsp;&nbsp;&nbsp;&nbsp;1.2 Category  
+&nbsp;&nbsp;&nbsp;&nbsp;1.3 Composition  
+&nbsp;&nbsp;&nbsp;&nbsp;1.4 Stage  
+&nbsp;&nbsp;&nbsp;&nbsp;1.5 Version  
+&nbsp;&nbsp;&nbsp;&nbsp;1.6 Chapter  
+&nbsp;&nbsp;&nbsp;&nbsp;1.7 Lines of Text  
+&nbsp;&nbsp;&nbsp;&nbsp;1.8 Manuscript  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.1 Provenance  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.2 Period  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.3 Type  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.4 Script  
+&nbsp;&nbsp;&nbsp;&nbsp;1.9 Manuscript Lines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.1 Material and Structural Features ($-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.2 Paratextual and Discoursive Features (@-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.3 Notes (#note:)  
+&nbsp;&nbsp;&nbsp;&nbsp;1.10 Fragment  
+&nbsp;&nbsp;&nbsp;&nbsp;1.11 Bibliographical References  
+2 Editing with eBL  
+&nbsp;&nbsp;&nbsp;&nbsp;2.1 Structure a Corpus  
+&nbsp;&nbsp;&nbsp;&nbsp;2.2 Prepare the Edition of a Composition  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1 Create a List of Manuscripts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 Format Museum and Accession Numbers  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3 Set Sigla in the List of Manuscripts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.4 Deal with Tablet Series and Catchlines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.5 Add Bibliography and Notes  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.6 Write an Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp;2.3 Reference Manuscript Lines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.1 Sides and Columns  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.2 Line Numbers  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.3 One Line of Text in Multiple Manuscript Lines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.4 Multiple Lines of Text in One Manuscript Line  
+&nbsp;&nbsp;&nbsp;&nbsp;2.4 Transliterate Manuscript Lines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.1 Broken Parts and Supplied Text  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.2 Rulings  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.3 Erasures  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.4 Ink Dots in the Armana Manuscripts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.5 Preserved Edges  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.6 Beginning and End of Excerpts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.7 Ligatures  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.8 Logogramms  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.9 Variants of KAM  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.10 KIMIN  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.11 Editorial Annotations and Interventions  
+&nbsp;&nbsp;&nbsp;&nbsp;2.5 Reconstruct the Lines of Text  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1 Principles of Textual Criticism  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2 Normalisation  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.3 Grammer and Lexicon  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.4 Some Special Cases and Recurring Questions  
+&nbsp;&nbsp;&nbsp;&nbsp;2.6 Reconstruct a Standard Spelling  
+&nbsp;&nbsp;&nbsp;&nbsp;2.7 Analyse and Annotate  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.1 Lemmatisation  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.2 POS-Tagging  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.3 Critical Apparatus  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.4 Parallel Lines  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.5 Scansion](#2.7.5-scansion)    
+&nbsp;&nbsp;&nbsp;&nbsp;[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)  
+&nbsp;&nbsp;&nbsp;&nbsp;2.9 Canonical Example
 # 1 Basic Concepts, Definitions, and Terminology
 ## 1.0 Overview
 `Corpus > Category > Composition > Stage > Version > Chapter > Line of Text > Manuscript Lines`
@@ -225,12 +225,12 @@ A manuscript siglum has to be unique within a Chapter. A siglum is composed of i
 `UrkHelSch1`
 `UrkHelSch2`
 
-### 2.2.5 Deal with Tablet Series and Catchlines
+### 2.2.4 Deal with Tablet Series and Catchlines
 In a Composition with multiple ancient Chapters, Manuscripts with catchlines should be assigned a `Quo`-Siglum in the edition of the Chapter that the catchline refers to. So if e.g. `NinNA1` would be a Manuscript of SB Gilg. II and contained a catchline that refers to SB Gilg. III, it should have `NinNAQuo1` as its siglum in the edition of SB Gilg. III.
 
-### 2.2.4 Add Bibliography and Notes
+### 2.2.5 Add Bibliography and Notes
 The list of manuscripts allows for notes to be added to every Manuscript and for Manuscript specific bibliographical references. If a text edition also contains copies of the edited tablets, separate entries should be created for edition and copy, respectively.
-### 2.2.5 Write an Introduction
+### 2.2.6 Write an Introduction
 The edition proper of every Composition will be accompanied by an introductory page with links to the Chapters, Lists of Manuscripts, basic bibliography and an introduction. Extent and content of the introduction are left to the discretion of the editor.
 
 ## 2.3 Reference Manuscript Lines
