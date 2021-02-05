@@ -89,11 +89,14 @@ The Compositions of a Corpus can be arranged in groups according to a set of sha
 | `II` | Monologue and dialogue literature |
 | `III` | Literary Hymns and Prayers |
 
-The number of categories in a corpus and the number of compositions in each category is principally not restricted.
+The number of Categories in a Corpus and the number of Compositions in each Category is principally not restricted.
+
 ## 1.3 Composition
-Compositions are not defined in absolute terms. Whereas in a Corpus of inscriptions a certain king might be placed on the level of composition (with the chapters being the different inscriptions and category being the historical period in which he reigned), the Corpus of literature defines compositions as textual entities, loosely relying on Aristotle's definition of tragedy as something that represents a whole of a certain magnitude that has a beginning and middle and end ([Arist. Poet. 1450b](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0056%3Asection%3D1450b)). Compositions are referred to by arabic numerals affixed to the roman numerals that stand for a category, e.g. `L I.1` is Literature (`L`) > Narrative Poetry (`I`) > Story of the Flood (`1`). Compositions are represented in Stages and Versions and divided into Chapters.
+Compositions are not defined in absolute terms. Whereas in a Corpus of Royal Inscriptions a certain king might be placed on the level of Composition (with the Chapters being the different inscriptions and Category being the historical period in which he reigned), the Corpus of Literature defines Compositions as textual entities, loosely relying on Aristotle's definition of tragedy as something that represents a whole of a certain magnitude that has a beginning and middle and end ([Arist. Poet. 1450b](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0056%3Asection%3D1450b)). Compositions are referred to by Arabic numerals affixed to the Roman numerals that stand for a Category, e.g. `L I.1` is Literature (`L`) > Narrative Poetry (`I`) > Story of the Flood (`1`). Compositions are represented in Stages and Versions and divided into Chapters.
+
 ## 1.4 Stage
-Stage is a subgroup of texts of a Composition. It is not a property of a single Manuscript (cf. Period). A given subgroup of texts should belong to a distinct developmental stage of a composition’s history. The designation of Stages is not free but follows the division defined under Period.
+A Stage is a subgroup of texts of a Composition. It is not a property of a single Manuscript (cf. [Period](#1.8.2-period)). A given subgroup of texts should belong to a distinct developmental stage of a composition’s history. The designation of Stages is not free but follows the division defined under [Period](#1.8.2-period).
+
 ## 1.5 Version
 A Version describes a distinguishable form of a Composition within one of its Stages. The designation of Versions is free. To distinguish between Versions is particularly important when dealing with the fluidity of textual traditions in the Old-Babylonian period.
 ## 1.6 Chapter
