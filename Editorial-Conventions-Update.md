@@ -69,10 +69,10 @@ The first part of this document explains and defines key concepts and elements o
 `Corpus > Category > Composition > Stage > Version > Chapter > Line of Text > Manuscript Lines`
 
 ## 1.1 Corpus
-A Corpus is a group of [Compositions](#1-3-composition) with shared generic characteristics. Examples for genres are Literature, Divination, Magic, and Royal Inscriptions. Every such Corpus is referenced by a single letter siglum.
+A Corpus is a group of [Compositions](#1.3-composition) with shared generic characteristics. Examples for genres are Literature, Divination, Magic, and Royal Inscriptions. Every such Corpus is referenced by a single letter siglum.
 
 | Siglum | Genre |
-|--------|-------|
+|--------|:-------|
 | `L` | Literature |
 | `D`| Divination |
 | `M`| Magic |
@@ -83,7 +83,7 @@ The Compositions of a corpus are grouped in Categories.
 The Compositions of a Corpus can be arranged in groups according to a set of shared characteristics chosen by the editor. These characteristics can be e.g. ancient designations, literary form etc.  Each Category is referenced by a Roman numeral. The compositions of the Literature Corpus are divided into four Categories. 
 
 | Category-Number | Description | 
-|-----------------|-------------|
+|-----------------|:-------------|
 | `0`  | Catalogues|
 | `I` | Narrative Poetry |
 | `II` | Monologue and dialogue literature |
