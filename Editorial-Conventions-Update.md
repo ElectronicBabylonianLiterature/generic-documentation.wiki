@@ -17,51 +17,51 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.3 Type](#183-type)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.4 Script](#184-script)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.9 Manuscript Lines](#19-manuscript-lines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.1 Material and Structural Features ($-lines)](#191-material-and-structural-features-$-lines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.2 Paratextual and Discoursive Features (@-lines)](#192-paratextual-and-discoursive-features-@lines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.3 Notes (#note:)](#193-notes-#note)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.1 Material and Structural Features ($-lines)](#191-material-and-structural-features-($-lines))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.2 Paratextual and Discoursive Features (@-lines)](#192-paratextual-and-discoursive-features-(@lines))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.3 Notes (#note:)](#193-notes-(#note:))  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.10 Fragment](#110-fragment)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.11 Bibliographical References](#111-bibliographical-references)  
-2 Editing with eBL  
-&nbsp;&nbsp;&nbsp;&nbsp;2.1 Structure a Corpus  
-&nbsp;&nbsp;&nbsp;&nbsp;2.2 Prepare the Edition of a Composition  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.1 Create a List of Manuscripts  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.2 Format Museum and Accession Numbers  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3 Set Sigla in the List of Manuscripts  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.4 Deal with Tablet Series and Catchlines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.5 Add Bibliography and Notes  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.6 Write an Introduction  
-&nbsp;&nbsp;&nbsp;&nbsp;2.3 Reference Manuscript Lines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.1 Sides and Columns  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.2 Line Numbers  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.3 One Line of Text in Multiple Manuscript Lines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3.4 Multiple Lines of Text in One Manuscript Line  
+[2 Editing with eBL](#2-editing-with-eBL)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1 Structure a Corpus](#21-structure-a-corpus)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2 Prepare the Edition of a Composition](#22-prepare-the-edition-of-a-composition)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.1 Create a List of Manuscripts](#221-create-a-list-of-manuscripts)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.2 Format Museum and Accession Numbers](#222-format-museum-and-accession-numbers]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2.3 Set Sigla in the List of Manuscripts(#223-set-sigla-in-the-list-of-manuscripts)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.4 Deal with Tablet Series and Catchlines](#224-deal-with-tablet-series-and-catchlines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.5 Add Bibliography and Notes](#225-add-bibliography-and-notes)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.6 Write an Introduction](#226-write-an-introduction)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3 Reference Manuscript Lines](#23-reference-manuscript-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.1 Sides and Columns](#231-sides-and-columns)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.2 Line Numbers](#232-line-numbers)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.3 One Line of Text in Multiple Manuscript Lines](#233-one- line-of-text-in-multiple-manuscript-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.4 Multiple Lines of Text in One Manuscript Line](#234-multiple-lines-of-text-in-one-manuscript-line)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.4 Transliterate Manuscript Lines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.1 Broken Parts and Supplied Text  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.2 Rulings  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.3 Erasures  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.4 Ink Dots in the Armana Manuscripts  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.5 Preserved Edges  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.6 Beginning and End of Excerpts  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.7 Ligatures  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.8 Logogramms  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.9 Variants of KAM  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.10 KIMIN  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4.11 Editorial Annotations and Interventions  
-&nbsp;&nbsp;&nbsp;&nbsp;2.5 Reconstruct the Lines of Text  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1 Principles of Textual Criticism  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2 Normalisation  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.3 Grammer and Lexicon  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.4 Some Special Cases and Recurring Questions  
-&nbsp;&nbsp;&nbsp;&nbsp;2.6 Reconstruct a Standard Spelling  
-&nbsp;&nbsp;&nbsp;&nbsp;2.7 Analyse and Annotate  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.1 Alignment
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.2 Lemmatization  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.3 POS-Tagging 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.4 Parallel Lines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.5 Scansion](#2.7.5-scansion)    
-&nbsp;&nbsp;&nbsp;&nbsp;[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)  
-&nbsp;&nbsp;&nbsp;&nbsp;2.9 Canonical Example
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1 Broken Parts and Supplied Text](#241-broken-parts-and-supplied-text)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2 Rulings](#242-rulings)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3 Erasures](#243-erasures)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4 Ink Dots in the Armana Manuscripts](#244-ink-dots-in-the-armana-manuscripts)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.5 Preserved Edges](#245-preserved-edges)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.6 Beginning and End of Excerpts](#246-beginning-and-end-of-excerpts)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.7 Ligatures](#247-ligatures)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.8 Logogramms](#248-logogramms)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.9 Variants of KAM](#249-variants-of-kam)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.10 KIMIN](#2410-kimin)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.11 Editorial Annotations and Interventions](#2411-editorial-annotations-and-interventions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5 Reconstruct the Lines of Text](#25-reconstruct-the-lines-of-text)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.5.1 Principles of Textual Criticism](#251-principles-of-textual-criticism)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.5.2 Normalisation](#252-normalisation]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.5.3 Grammer and Lexicon](#253-grammar-and-lexicon)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.5.4 Some Special Cases and Recurring Questions](#254-some-special-cases-and-recurring-questions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.6 Reconstruct a Standard Spelling](#26-reconstruct-a-standard-spelling)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.7 Analyse and Annotate](#27-analyse-and-annotate)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.1 Alignment and Apparatus](#271-alignment-and-apparatus)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.2 Lemmatization](#272-lemmatization)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.3 POS-Tagging](#273-pos-tagging) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.4 Parallel Lines](#274-parallel-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.5 Scansion](#275-scansion)    
+&nbsp;&nbsp;&nbsp;&nbsp;[2.8 Add Bibliographical References](#28-add-bibliographical-references)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.9 Canonical Examples](#29-canonical-examples)
 
 # 1 Basic Concepts, Definitions, and Terminology
 
@@ -349,7 +349,8 @@ Word forms should be in concordance with the eBL-CDA. In difficult cases a justi
 The special Provenance Standard Text (`Std`) allows for the creation of a virtual archetypal manuscript. Put at the top of the score of manuscript lines, Standard Text Manuscripts thus enable the reconstruction of a standard spelling. Other than the normalisation the reconstruction of a standard spelling is an optional element of eBL-editions.
 
 ## 2.7 Analyse and Annotate
-### 2.7.1 Alignment
+
+### 2.7.1 Alignment and Apparatus
 Once the manuscripts are entered, they have to be aligned, i.e., the editor has to declare to which word of the standard reconstruction does every word of the manuscripts belong. The process is automatized and only ambiguous cases have to be entered by hand. At this point, variant words or ommitted words can be entered. 
 
 Substantial variation is to be documented in an apparatus entry to the normalised line. The rule of thumb here is different literal interpretation = substantial variant. The Apparatus should be put in the same line as the normalisation.  
