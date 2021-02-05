@@ -4,9 +4,9 @@ The first part of this document explains and defines key concepts and elements o
 ## Table of Contents
 [1 Basic Concepts, Definitions, and Terminology](#1-Basic-Concepts,-Definitions,-and-Terminology)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.0 Overview](#10-overview)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#11-corpus)
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Category](#12-category)
-&nbsp;&nbsp;&nbsp;&nbsp;[1.3 Composition](#13-composition)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Corpus](#11-corpus)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Category](#12-category)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3 Composition](#13-composition)  
 &nbsp;&nbsp;&nbsp;&nbsp;1.4 Stage  
 &nbsp;&nbsp;&nbsp;&nbsp;1.5 Version  
 &nbsp;&nbsp;&nbsp;&nbsp;1.6 Chapter  
