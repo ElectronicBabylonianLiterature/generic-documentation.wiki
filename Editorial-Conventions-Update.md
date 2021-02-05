@@ -118,7 +118,7 @@ A Manuscript is a Fragment (cf. fragment) that has been identified as a textual 
 
 ### 1.8.1 Provenance
 | Region | Place | Siglum |
-|--------|-------|--------|
+|--------|:------|:--------|
 | Assyria |  | `Assa` |
 | | Aššur | `Ašš` |
 | | Ḫuzirina | `Huz` |
