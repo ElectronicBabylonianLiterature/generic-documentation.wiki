@@ -62,11 +62,14 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.5 Scansion](#2.7.5-scansion)    
 &nbsp;&nbsp;&nbsp;&nbsp;[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.9 Canonical Example
+
 # 1 Basic Concepts, Definitions, and Terminology
+
 ## 1.0 Overview
 `Corpus > Category > Composition > Stage > Version > Chapter > Line of Text > Manuscript Lines`
+
 ## 1.1 Corpus
-A Corpus is a group of compositions with shared generic characteristics. Examples for genres are Literature, Divination, Magic, and Royal Inscriptions. Every such corpus is referenced by a single letter siglum.
+A Corpus is a group of [Compositions](#1-3-composition) with shared generic characteristics. Examples for genres are Literature, Divination, Magic, and Royal Inscriptions. Every such Corpus is referenced by a single letter siglum.
 
 | Siglum | Genre |
 |--------|-------|
@@ -75,9 +78,9 @@ A Corpus is a group of compositions with shared generic characteristics. Example
 | `M`| Magic |
 | `R` | Royal Inscriptions|
 
-The compositions of a corpus are grouped in Categories.
+The Compositions of a corpus are grouped in Categories.
 ## 1.2 Category
-The compositions of a corpus can be arranged in groups according to a set of shared characteristics chosen by the editor. These characteristics can be e.g. ancient designations, literary form etc.  Each category is referenced by a roman numeral. The compositions of the literature corpus are divided into four categories. 
+The Compositions of a Corpus can be arranged in groups according to a set of shared characteristics chosen by the editor. These characteristics can be e.g. ancient designations, literary form etc.  Each Category is referenced by a Roman numeral. The compositions of the Literature Corpus are divided into four Categories. 
 
 | Category-Number | Description | 
 |-----------------|-------------|
