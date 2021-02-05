@@ -115,6 +115,7 @@ Manuscript Lines are assigned to Lines of Text and contain the textual data that
 
 ## 1.8 Manuscript
 A Manuscript is a Fragment (cf. fragment) that has properly been identified as a textual witness of a Composition. Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a Corpus. In the future tablets edited as Manuscripts of a Corpus will be automatically extracted and put in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Each Manuscript has the following properties: Provenance, Period, Type. The bibliographical information for each Manuscript can be added in the List of Manuscripts.
+
 ### 1.8.1 Provenance
 | Region | Place | Siglum |
 |--------|-------|--------|
@@ -177,12 +178,12 @@ For the dates given cf. Frahm, _Geschichte des alten Mesopotamien_ (2013) 273–
 For some of the periods (`OB, MB, MA, NA, LB`) there is the option to specify if a manuscript seemingly stems from the beginning or the end of a given period. This indication is not meant to be definitive but rather functions as a flag for tablets where further paleographical (etc.) research could yield interesting results.
 
 ### 1.8.3 Type
-ø: A library manuscript contains a complete composition or chapter. Library is the default type.  
-`Sch`: School manuscripts contain multiple excerpts form different compositions.  
-`Com`: A commentary manuscript is a text that is dedicated to a particular composition and cites words, lines or parts in order to explain, clarify, interpret.  
-`Quo`: Quotations are singular lines of a composition that are cited in a different context, usually in order to elucidate a line or word of a different composition or to refer to a composition via its incipit (e.g. catalogue entries, catchlines).  
-`Ex`: Excerpt manuscripts only contain a part of a given chapter and are not school manuscripts.  
-`Par`: Parallel manuscripts attest to a text that runs parallel to an edited composition but are themselves not manuscripts of that composition as they deviate substantially in other places.  
+ø: A library Manuscript contains a complete Composition or Chapter. Library is the default type.  
+`Sch`: School Manuscripts contain multiple excerpts form different compositions.  
+`Com`: A commentary Manuscript is a text that is dedicated to a particular composition and cites words, lines or parts in order to explain, clarify, interpret.  
+`Quo`: Quotations are singular lines of a composition that are cited in a different context, usually in order to elucidate a line or word of a different Composition or to refer to a composition via its incipit (e.g. catalogue entries, catchlines).  
+`Ex`: Excerpt Manuscripts only contain a part of a given chapter and are not school manuscripts.  
+`Par`: Parallel Manuscripts attest to a text that runs parallel to an edited Composition but are themselves not Manuscripts of that Composition as they deviate substantially in other places.  
 `Var`: Everything else.
 
 ### 1.8.4 Script
