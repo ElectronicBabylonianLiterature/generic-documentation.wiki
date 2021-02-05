@@ -246,6 +246,7 @@ Every line of transliteration is preceded by the Manuscript siglum and exact ide
 ### 2.3.1 Sides and Columns
 Use `o` for obverse, `r` for reverse. If you can not determine to which side of a Manuscript with only one side preserved a line belongs, the indication of the side is simply left out. If a line is written entirely on one of the edges of the Manuscript use one of the following designations:
 
+|Abbreviation | Description |
 |----|:---|
 | `b.e.` | bottom edge |
 | `e.` | edge |
