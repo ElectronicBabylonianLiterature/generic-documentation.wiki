@@ -9,19 +9,19 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 Composition](#13-composition)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.4 Stage](#14-stage)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.5 Version](#15-version)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.6 Chapter  
-&nbsp;&nbsp;&nbsp;&nbsp;1.7 Lines of Text  
-&nbsp;&nbsp;&nbsp;&nbsp;1.8 Manuscript  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.1 Provenance  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.2 Period  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.3 Type  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8.4 Script  
-&nbsp;&nbsp;&nbsp;&nbsp;1.9 Manuscript Lines  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.1 Material and Structural Features ($-lines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.2 Paratextual and Discoursive Features (@-lines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9.3 Notes (#note:)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.10 Fragment  
-&nbsp;&nbsp;&nbsp;&nbsp;1.11 Bibliographical References  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.6 Chapter](#16-chapter)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.7 Lines of Text](#17-lines-of-text)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.8 Manuscript](#18-manuscript)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.1 Provenance](#181-provenance)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.2 Period](#182-period)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.3 Type](#183-type)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.8.4 Script](#184-script)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.9 Manuscript Lines](#19-manuscript-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.1 Material and Structural Features ($-lines)](#191-material-and-structural-features-$-lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.2 Paratextual and Discoursive Features (@-lines)](#192-paratextual-and-discoursive-features-@lines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.9.3 Notes (#note:)](#193-notes-#note)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.10 Fragment](#110-fragment)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.11 Bibliographical References](#111-bibliographical-references)  
 2 Editing with eBL  
 &nbsp;&nbsp;&nbsp;&nbsp;2.1 Structure a Corpus  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2 Prepare the Edition of a Composition  
