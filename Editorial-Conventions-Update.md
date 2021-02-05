@@ -55,9 +55,9 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.4 Some Special Cases and Recurring Questions  
 &nbsp;&nbsp;&nbsp;&nbsp;2.6 Reconstruct a Standard Spelling  
 &nbsp;&nbsp;&nbsp;&nbsp;2.7 Analyse and Annotate  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.1 Lemmatisation  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.2 POS-Tagging  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.3 Critical Apparatus  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.1 Alignment
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.2 Lemmatization  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.3 POS-Tagging 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.7.4 Parallel Lines  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.7.5 Scansion](#2.7.5-scansion)    
 &nbsp;&nbsp;&nbsp;&nbsp;[2.8 Add Bibliographical References](#2.8-add-bibliographical-references)  
@@ -90,16 +90,16 @@ The Compositions of a Corpus can be arranged in groups according to a set of sha
 | `II` | Monologue and dialogue literature |
 | `III` | Literary Hymns and Prayers |
 
-The number of Categories in a Corpus and the number of Compositions in each Category is principally not restricted.
+The number of Categories in a Corpus and the number of Compositions in each Category is not restricted.
 
 ## 1.3 Composition
 Compositions are not defined in absolute terms. Whereas in a Corpus of Royal Inscriptions a certain king might be placed on the level of Composition (with the Chapters being the different inscriptions and Category being the historical period in which he reigned), the Corpus of Literature defines Compositions as textual entities, loosely relying on Aristotle's definition of tragedy as something that represents a whole of a certain magnitude that has a beginning and middle and end ([Arist. Poet. 1450b](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0056%3Asection%3D1450b)). Compositions are referred to by Arabic numerals affixed to the Roman numerals that stand for a Category, e.g. `L I.1` is Literature (`L`) > Narrative Poetry (`I`) > Story of the Flood (`1`). Compositions are represented in Stages and Versions and divided into Chapters.
 
 ## 1.4 Stage
-A Stage is a subgroup of texts of a Composition. It is not a property of a single Manuscript (cf. [Period](#1.8.2-period)). A given subgroup of texts should belong to a distinct developmental stage of a composition’s history. The designation of Stages is not free but follows the division defined under [Period](#1.8.2-period).
+A Stage is a subgroup of texts of a Composition. It is not a property of a single Manuscript (cf. [Period](#1.8.2-period)). A given subgroup of texts should belong to a distinct developmental stage of a composition’s history. The designation of Stages should follow the division defined under [Period](#1.8.2-period).
 
 ## 1.5 Version
-A Version describes a distinguishable form of a Composition within one of its Stages. The designation of Versions is free. To distinguish between Versions is particularly important when dealing with the fluidity of textual traditions in the Old-Babylonian period.
+A Version describes a distinguishable form of a Composition within one of its Stages. The designation of Versions is free. To distinguish between Versions is particularly important when dealing with fluid textual traditions e.g. in the Old-Babylonian period.
 
 ## 1.6 Chapter
 Technically Chapters are sequences of words arranged in Lines of Text. Conceptually, a Chapter is a coherent and in most cases dependant part of a Composition. The division of a Composition into Chapters should follow ancient conventions (_ṭuppu_, _nisḫu_, _pirsu_ etc.) wherever possible (classification: `Ancient`). If no ancient division into Chapters is known Chapters can be used to establish a conventional order among the parts of a Composition (classification: `Modern`).  
@@ -114,7 +114,7 @@ Once fully implemented the flexible line numerals will be able to meet all kinds
 Manuscript Lines are assigned to Lines of Text and contain the textual data that their reconstruction is based on.
 
 ## 1.8 Manuscript
-A Manuscript is a Fragment (cf. fragment) that has properly been identified as a textual witness of a Composition. Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a Corpus. In the future tablets edited as Manuscripts of a Corpus will be automatically extracted and put in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Each Manuscript has the following properties: Provenance, Period, Type. The bibliographical information for each Manuscript can be added in the List of Manuscripts.
+A Manuscript is a Fragment (cf. fragment) that has been identified as a textual witness of a Composition. Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a Corpus. In the future tablets edited as Manuscripts of a Corpus will be automatically extracted and put in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Each Manuscript has the following properties: Provenance, Period, Type. The bibliographical information for each Manuscript can be added in the List of Manuscripts.
 
 ### 1.8.1 Provenance
 | Region | Place | Siglum |
@@ -180,7 +180,7 @@ For some of the periods (`OB, MB, MA, NA, LB`) there is the option to specify if
 ### 1.8.3 Type
 ø: A library Manuscript contains a complete Composition or Chapter. Library is the default type.  
 `Sch`: School Manuscripts contain multiple excerpts form different compositions.  
-`Com`: A commentary Manuscript is a text that is dedicated to a particular composition and cites words, lines or parts in order to explain, clarify, interpret.  
+`Com`: A commentary Manuscript is a text that cites sections of a text in order to explain them. When sections of the text are cited in commentaries on other works (e.g. quotations of _Enūma eliš_ in an astrological commentary), those commentary tablets are classified as `Quo`.
 `Quo`: Quotations are singular lines of a composition that are cited in a different context, usually in order to elucidate a line or word of a different Composition or to refer to a composition via its incipit (e.g. catalogue entries, catchlines).  
 `Ex`: Excerpt Manuscripts only contain a part of a given chapter and are not school manuscripts.  
 `Par`: Parallel Manuscripts attest to a text that runs parallel to an edited Composition but are themselves not Manuscripts of that Composition as they deviate substantially in other places.  
@@ -188,17 +188,18 @@ For some of the periods (`OB, MB, MA, NA, LB`) there is the option to specify if
 
 ### 1.8.4 Script
 As the script of a given tablet can be deduced from the combination of Provenance and Period. Information about the script (or ductus) is not included in the siglum or the List of Manuscripts. For the Babylonian tablets from Nineveh the combination of `Nin` and `NB` should be used, e.g. `NinNB2`. The Middle-Babylonian tablets from Aššur are to be treated similarly. Special cases like e.g. Late-Babylonian tablets that exhibit archaising sign forms, are not reflected in the siglum but should be described in the notes to a given Manuscript in the List of Manuscripts.
+
 ## 1.9 Manuscript Lines
-Manuscript Lines are assigned to a Line of Text. They consist of a line number and transliterated text respective to the lines of a tablet that contain a Line of Text. The transliteration should follow the eBL-ATF conventions that also apply to the Fragmentarium, see the formal definition here.
+Manuscript Lines are assigned to a Line of Text. They consist of a line number and transliterated text respective to the lines of a tablet that contain a Line of Text. The transliteration should follow the eBL-ATF conventions that also apply to the Fragmentarium, see the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md).
 
 ### 1.9.1 Material and Structural Features (`$`-lines)
-Information about the state of preservation, rulings, or the beginning and end of excerpts can be linked to a Manuscript Line, see the definition of the $-lines and cf. . 
+Information about the state of preservation, rulings, or the beginning and end of excerpts can be linked to a Manuscript Line, see the definition of the $-lines and cf. here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines-1). 
 
 ### 1.9.2 Paratextual and Discoursive Features (`@`-lines)
-Information about different structural components of a manuscript's text, like e.g. a date, colophon, or freely set demarcations of discourse units can be linked to a Manuscript Line, see the definition of @-lines.
+Information about different structural components of a manuscript's text, like e.g. a date, colophon, or freely set demarcations of discourse units can be linked to a Manuscript Line, see the definition of @-lines(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines).
 
 ### 1.9.3 Notes (`#note:`)
-Notes can be added to Manuscript Lines and Lines of Text. Notes allow for emphasis in formatting, transliteration of Sumerian and Akkadian and bibliographical references, see the formal definition of Note Lines.
+Notes can be added to Manuscript Lines and Lines of Text. Notes allow for emphasis in formatting, transliteration of Sumerian and Akkadian and bibliographical references, see the formal definition of Note Lines here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#note-lines).
 
 ## 1.10 Fragment
 A Fragment is an inscribed physical artefact, usually a part of a clay tablet. Fragments are edited in the Fragmentarium, especially if they haven’t been published and assigned yet.
@@ -207,7 +208,7 @@ A Fragment is an inscribed physical artefact, usually a part of a clay tablet. F
 Bibliographical References to Manuscripts in the List of Manuscripts are created with the help of an interface that works similar to the one used in the Fragmentarium. Bibliographical references in Notes are to be formated according the schema `@bib{ID@pages}`, e.g. `@bib{RN143@234-237}`. The has to match an entry in the eBL-Bibliography. The "pages" element of the schema is free text and thus allows for prefixes like `pl.` to be used. Avoid abbreviations like `ff.` or `sqq.` and give exact page ranges.
 # 2 Editing with eBL
 ## 2.1 Structure a Corpus
-The concepts, entities and the overall structure defined above were modelled on the corpus of standard babylonian literature. The names chosen make this point of reference apparent. The definitions, on the other hand, are as general as possible and were not tailored to the particularities of a single genre. In the preparation of a corpus for its edition with the eBL Corpus Editor it is a crucial first step to match the particular structure of a corpus of texts against the model explicated above. When deciding what parts and aspects of a corpus should be represented on which level it is helpful to focus on the relational aspects of the definitions. Important questions to ask are:
+The concepts, entities and the overall structure defined above were modelled on the corpus of Standard Babylonian literature. The names chosen make this point of reference apparent. The definitions, on the other hand, are as general as possible and were not tailored to the particularities of a single genre. In the preparation of a corpus for its edition with the eBL Corpus Editor it is a crucial first step to match the particular structure of a corpus of texts against the model defined above. When deciding what parts and aspects of a corpus should be represented on which level it is helpful to focus on the relational aspects of the definitions. Important questions to ask are:
 
 * What do I want to display at the same time on one page? 
 * How many sublevels do I need to adequately represent the structure of my corpus?
@@ -229,8 +230,9 @@ For every Chapter of a Composition, you need to create a List of Manuscripts. On
 
 ### 2.2.2 Format Museum and Accession Numbers
 The format of the museum and accession numbers should follow the conventions that also apply to the Fragmentarium. If there is both a museum and an accession number, the museum number suffices. For Manuscripts that consist of multiple directly joining fragments give only the number of the fragment with the lowest museum or accession number and add a plus sign.
+
 ### 2.2.3 Set Sigla in the List of Manuscripts
-A manuscript siglum has to be unique within a Chapter. A siglum is composed of information about a manuscripts Provenance, Period, Type, and an additional disambiguator. When setting a siglum in the List of Manuscripts, only the disambiguator needs to be entered manually. The rest of the necessary information will be automatically extracted from the respective fields. Arabic numerals should be used to distinguish between multiple Manuscripts with the same Period and Provenance properties. Note that indirectly joining parts of a Manuscript are transliterated in separate lines, each with an independent line numbering. Lower case letters should be used to indicate that Manuscripts are part of the same physical tablet if they don't join directly.
+A manuscript siglum has to be unique within a Chapter. A siglum is composed of information about a manuscripts Provenance, Period, Type, and an additional disambiguator. When setting a siglum in the List of Manuscripts, only the disambiguator needs to be entered manually. The rest of the necessary information will be automatically extracted from the respective fields. Arabic numerals should be used to distinguish between multiple Manuscripts with the same Period and Provenance properties. Note that indirectly joining parts of a Manuscript are transliterated in separate lines, each with an independent line numbering. Lower case letters should be used to indicate that Manuscripts are part of the same physical tablet if they don't join directly and lines do not overlap.
 #### Example
 `UrkHelSch1`
 `UrkHelSch2`
@@ -240,6 +242,7 @@ In a Composition with multiple ancient Chapters, Manuscripts with catchlines sho
 
 ### 2.2.5 Add Bibliography and Notes
 The list of manuscripts allows for notes to be added to every Manuscript and for Manuscript specific bibliographical references. If a text edition also contains copies of the edited tablets, separate entries should be created for edition and copy, respectively.
+
 ### 2.2.6 Write an Introduction
 The edition proper of every Composition will be accompanied by an introductory page with links to the Chapters, Lists of Manuscripts, basic bibliography and an introduction. Extent and content of the introduction are left to the discretion of the editor.
 
@@ -247,7 +250,7 @@ The edition proper of every Composition will be accompanied by an introductory p
 Every line of transliteration is preceded by the Manuscript siglum and exact identification of the Manuscript Lines that are being transliterated. Line number and transliteration are separated by a full stop and a space.
 
 ### 2.3.1 Sides and Columns
-Use `o` for obverse, `r` for reverse. If you can not determine to which side of a Manuscript with only one side preserved a line belongs, the indication of the side is simply left out. If a line is written entirely on one of the edges of the Manuscript use one of the following designations:
+Use `o` for obverse, `r` for reverse. If you cannot determine to which side of a Manuscript with only one side preserved a line belongs, the indication of the side can be left blank. If a line is written entirely on one of the edges of the Manuscript use one of the following designations (and see here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels)):
 
 |Abbreviation | Description |
 |----|:---|
@@ -257,13 +260,13 @@ Use `o` for obverse, `r` for reverse. If you can not determine to which side of 
 | `r.e.` | right edge |
 | `t.e.` | top edge |
 
-For columns use lower case roman numerals like `i, ii, iii, iv`, cf. the formal definition here. As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is no need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, like e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
+For columns use lower case roman numerals like `i, ii, iii, iv`, cf. the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). As it is possible to reconstruct the number of columns of literary tablets with a high degree of certainty there is no need for a strict relative column numbering that only counts the columns preserved in a fragmentary tablet, like e.g. `ii'`. Instead, an absolute column numbering is preferred, so e.g. `iii` indicates the first column of the reverse of a two-column tablet even if the right-hand edge of that tablet is not preserved.
 
 ### 2.3.2 Line Numbers
-The numbering of Manuscript Lines on a side or in a column follows the same conventions as the strict numbering of Lines of Text, cf. Lines of Text above and the formal definition. Use arabic numerals, prefixes (`a+, b+, ...`) to deal with lacunae, ranges, a suffixed prime if the first line of a manuscript is not preserved, and suffixed disambiguators (`a, b, c`) where needed.
+The numbering of Manuscript Lines on a side or in a column follows the same conventions as the strict numbering of Lines of Text, cf. Lines of Text above and the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). Use arabic numerals, prefixes (`a+, b+, ...`) to deal with lacunae, ranges, a suffixed prime if the first line of a manuscript is not preserved, and suffixed disambiguators (`a, b, c`) where needed.
 
 ### 2.3.3 One Line of Text in Multiple Manuscript Lines
-If a Line of Text is spread over multiple Manuscript Lines use a number range. Don't use `1f.`, `1seq.`, but `1-2`. The linebreaks between words should be indicated with a `|`, for linebreaks within a word us `;`.
+If a Line of Text is spread over multiple Manuscript Lines use a number range. Don't use `1f.`, `1seq.`, but `1-2`. The line breaks between words should be indicated with a `|`, for linebreaks within a word us `;`.
 
 ### 2.3.4 Multiple Lines of Text in One Manuscript Line
 Add lower case letters (`a, b, c`) to the line number if a Manuscript Line contains more than one Line of Text. If the endpoint of a Line of Text is indicated with a _Glossenkeil_, transliterate it as `:` or `:.` respectively. The _Glossenkeil_ should always be transliterated at the end of that line and not at the beginning of the next. In these cases, the _Glossenkeil_ should always be followed by the annotation `$ line continues`.
@@ -276,13 +279,13 @@ If a word is partly preserved the spelling of the broken part is to be supplied.
 If a line is partly broken off, it should be indicated how many signs are lost by putting the respective number of `x`-signs between square brackets, e.g. `[x x x] e-liš la na-bu-u₂ ša₂-ma-mu`. Don’t use `[...]`, unless there is no other option (e.g. variant lines, that are only partially preserved, commentaries that are only attested in a single partly preserved manuscript etc.). The estimation of the size of a gap or part that is broken off should always be indicated by the respective number of `x`-signs between square brackets. For complex signs like e.g., `ABZU` put one `x`.
 
 ### 2.4.2 Rulings
-The annotation `$ single ruling` and `$ double ruling` for rulings on a Manuscript is to put at the end of the Manuscript line that precedes the ruling, cf. also the formal definition of `$`-lines.
+The annotation `$ single ruling` and `$ double ruling` for rulings on a Manuscript should be placed at the end of the Manuscript line that precedes the ruling, cf. also the formal definition of `$`-lines.
 
 ### 2.4.3 Erasures
-The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°`, cf. the formal definition here. There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
+The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°`, cf. the formal definition here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
 
 ### 2.4.4 Ink Dots in the Armana Manuscripts
-To transliterate the punctuation in the Manuscripts from Amarna use the Unicode character U+2022 “•”. The same set of flags (`#, !, ?, *`) and brackets (`[ ], ( ), °\°`) applicable to cuneiform signs can also be applied to the bullet. If an ink dot is placed above a cuneiform sign on the tablet, the bullet documenting the ink dot in the transliteration follows the respective sign.
+To transliterate the punctuation in the Manuscripts from Amarna use the Unicode character U+2022 “•” (see here(https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#non-normalized-text)). The same set of flags (`#, !, ?, *`) and brackets (`[ ], ( ), °\°`) applicable to cuneiform signs can also be applied to the bullet. If an ink dot is placed above a cuneiform sign on the tablet, the bullet documenting the ink dot in the transliteration follows the respective sign.
 
 ### 2.4.5 Preserved Edges
 The annotation `$ end of side` and `$ end of column` for the preserved edges is to be put at the end of the last line of a side or column.
@@ -315,19 +318,24 @@ If you encounter a wrong sequence of signs on a tablet, transliterate them in th
 
 ## 2.5 Reconstruct the Lines of Text
 
+> Ohne feste kritische Grundlage wird das philologische Gebäude auf Sand aufgeführt und die philologische Wissenschaft gestaltet sich zum bloßen Dilettantismus
+
+> W. Freund, [_Triennium philologicum oder Grunzüge der philologischen Wissenschaften_](https://books.google.de/books?id=PFJeAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false). Leipzig, 1874
+
 ### 2.5.1 Principles of Textual Criticism
-The editions prepared within the framework of the eBL-project are both critical and diplomatic: Diplomatic because every textual withness is transliterated with as little editorial intervention as possible; critical because the score transliteration is accompanied by a normalised version of the respective line that results from the critical-comparative activity of the editor and doesn’t have to agree with any particular manuscript or with the version attested by the majority of the witnesses. The method by which a normalised version is deduced from the positive manuscript evidence (_recensio_) is neither stemmatological, nor following the _Leithandschriftenprinzip_, but eclectic: Readings are drawn from all the manuscripts available and their selection is based on the critics' evaluation of the internal and external evidence at hand. As opposed to Lambert, who outlined his model of eclectic reconstruction in his _Babylonian Creation Myth_ (pp. 9–10), the version deduced from the positive manuscript evidence can and shall be subjected to the critics' corrections (_emendatio_).  
-The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the Apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below). As the normalised line is conceptualised as a means of communication with the reader – making e.g. the grammatical analysis of a given line apparent – and not as the representation of an original or archetype, this approach seems justified. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different flavours (assyrian, late babylonian etc.) of Standard Babylonian. The latter is inevitably the case if a critic refrains from emendatio.
+The editions prepared within the framework of the eBL-project are both critical and diplomatic: Diplomatic because every textual withness is transliterated with as little editorial intervention as possible; critical because the score transliteration is accompanied by a normalised version of the respective line that results from the critical-comparative activity of the editor and doesn’t have to agree with any particular manuscript or with the version attested by the majority of the witnesses. The method by which a normalised version is deduced from the positive manuscript evidence (_recensio_) is neither stemmatological, nor following the _Leithandschriftenprinzip_, but eclectic: Readings are drawn from all the manuscripts available and their selection is based on the editor’s evaluation of the internal and external evidence at hand. As opposed to Lambert, who outlined his model of eclectic reconstruction in his _Babylonian Creation Myth_ (pp. 9–10), the version deduced from the positive manuscript evidence can and shall be subjected to the editor’s corrections (_emendatio_).
+
+The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the Apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below). The normalised line is conceptualised as an intermediary step between the transliteration and the translation, and thus as a means of making exegetical options apparent to the reader – e.g. the grammatical analysis of a given line –, and not as the representation of an original or archetype. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different dialects (Assyrian, Late Babylonian etc.) occurring in manuscripts of Standard Babylonian literature. The latter is inevitably the case if an editor refrains from emendatio.
 
 ### 2.5.2 Normalisation
 In general, the normalisation is to be understood as a phonemic representation of a line and not as its phonetic rendering. If a part of a line can’t be reconstructed, this is indicated by putting … in the normalisation. Always use lower case letters, even for names.
 
 ### 2.5.3 Grammer and Lexicon
-Word forms should be in concordance with the eBL-CDA. In difficult cases a justified deviation from this rule is possible. With regards to Grammar, _GAG_<sup>3</sup> applies.
+Word forms should be in concordance with the eBL-CDA. In difficult cases a justified deviation from this rule is possible. With regards to Grammar, _GAG_³ applies.
 
 ### 2.5.4 Some Special Cases and Recurring Questions
 * _tiāmtu_ with case inflexion instead of _tiāmat_ (cf. Borger _OrNS_ 77 (2008) 272 (Rez. Talon SAACT 4))
-* The divine name _ānum_ should be transcribed as _ānu_ (with long _ā_, see Edzard, _Sumerian Grammar_ (2003) 13; since it appears in the last position of the verse, e.g. in Ee I 105) but transliterated as `a-num` or `a-nim`, as the sign `NUM` is otherwise hardly ever used to write /nu/.
+* The divine name _ānum_ should be transcribed as _ānu_ (with long _ā_, see Edzard, _Sumerian Grammar_ (2003) 13; since it appears in the last position of the verse, e.g. in _Ee_ I 105) but transliterated as `a-num` or `a-nim`, as the sign `NUM` is otherwise hardly ever used to write /nu/.
 * Don’t decline names, unless the cases are clearly marked in the respective spellings (e.g. `ap-sa-a`).
 * Avoid genitive in /e/ except for Assyrian tablets
 * _qereb_, not _qirib_
@@ -335,25 +343,29 @@ Word forms should be in concordance with the eBL-CDA. In difficult cases a justi
 * For the normalisation of I-_w_ preterite forms we use the short and not the long forms, so _ubil_, not _ūbil_ (pace v.Soden, with Huehnergard “Three Notes on Akkadian Morphology,” _Fs Lambdin_ (1987) 191–193).
 * Vetitive particle should be put as ai following the eBL-_CDA_
 * _igigû/î_ and _anunakkū/ī_ in accordance with the eBL-_CDA_
-ayyu „which“, not ayyû
+* ayyu „which“, not ayyû
 
 ## 2.6 Reconstruct a Standard Spelling
 The special Provenance Standard Text (`Std`) allows for the creation of a virtual archetypal manuscript. Put at the top of the score of manuscript lines, Standard Text Manuscripts thus enable the reconstruction of a standard spelling. Other than the normalisation the reconstruction of a standard spelling is an optional element of eBL-editions.
 
 ## 2.7 Analyse and Annotate
-### 2.7.1 Lemmatisation
-Once implemented, the process of Lemmatisation will be described here.
-### 2.7.2 POS-Tagging
-Once implemented, the process of grammatical annotation and Position of Speech-tagging will be described here.
-### 2.7.3 Critical Apparatus
+### 2.7.1 Alignment
+Once the manuscripts are entered, they have to be aligned, i.e., the editor has to declare to which word of the standard reconstruction does every word of the manuscripts belong. The process is automatized and only ambiguous cases have to be entered by hand. At this point, variant words or ommitted words can be entered. 
+
 Substantial variation is to be documented in an apparatus entry to the normalised line. The rule of thumb here is different literal interpretation = substantial variant. The Apparatus should be put in the same line as the normalisation.  
 A word, to which an apparatus entry exists, is followed by a `†`. The respective Apparatus entry is then preceded by `†`. If more than one apparatus entry is necessary, disambiguate by adding arabic numerals to the dagger, like `†`, `†2`, `†3`.  
 The entry itself consists of the siglum of the Manuscript that contains a variant reading and the normalised reading. If a variant reading is attested by more than one Manuscript the respective manuscript sigla are concatenated using the `&` sign (examples below). If a word of the reconstructed line is missing in a manuscript the apparatus entry for that should be `† NinNA1 ø`.  
 In cases where no well-founded critical decision is possible, simple variants are to be documented by the following shorthand: if some manuscripts contain e.g. the conjunction _u_ and others omit it, this can be indicated by transcribing `(u)` in the normalised line. Another frequent cause for the application of this shorthand is the enclitic particle _-ma_.  
 If manuscripts vary above the level of the single word, this should be documented with an apparatus entry that refers to the whole line. To indicate that an apparatus entry refers to a whole line put the `†`-symbol in front of the first word.
 
+### 2.7.2 Lemmatisation
+Once the text is aligned, the standard reconstruction can be lemmatized using the same lemmatizer that is available in the Fragmentarium. When a word is lemmatized, all words aligned with it are given the same lemmatization. This can be changed manually, e.g. if there is a variant.
+
+### 2.7.3 POS-Tagging
+Once implemented, the process of grammatical annotation and Position of Speech-tagging will be described here.
+
 ### 2.7.4 Parallel Lines
-If the same line is attested more then once within the same composition or it appears unchanged in a different composition this should be indicated after the normalisation after the apparatus entries in accordance with the following schema: `// Genre Siglum Category-Number (Stage) (Version) (Chapter_Number) Line_Number` e.g `// L I.2 I 158` or `// L I.4 SB VII 23–123`.
+If the same line is attested more then once within the same composition or it appears unchanged in a different composition this should be indicated after the normalisation after the apparatus entries in accordance with the following schema: `// Genre Category.Index (Stage) (Version) (Chapter_Number) Line_Number` e.g `// L I.2 I 158` (= Literature, Category I, Index 2, Chapter I, line 158) or `// L I.4 SB VII 23–123`.
 Chapter, Version and Stage must only be given if a composition has more than one Chapter, Version, or Stage.  
 If a parallel line shows substantial variation in comparison to the respective line of the text being edited, this fact should be indicated by a cf. after `//`, e.g. `// cf. L I.4 OB II 3`.  
 Links to the Fragmentarium are also possible, using `// F Fragmentarium_id (&d) (surface) Line_Number, e.g. `// F K.12341 o` . `&d` ("and duplicates") and `surface` are facultative. The latter follows the standard abbreviations for ATF Labels.  
@@ -381,4 +393,34 @@ Notes can be added to Lines of Text and Manuscript Lines. Commentary in Notes sh
 44'. mūtu | īrimūšī-ma || našûšu | ana qabri
 	UrkHel1 r 8b. mu-u₂-tu₂ i-ri-mu-ši-ma na-šu-šu₂ a-na qab-ri₃
 	UrkHel3 15b. mu-u₂-tu i-ri-mu-ši-ma <...>
+```
+```
+2 bānû (|) ê (|) u qê || mušēṣû (|) urqīti // (Marduk 5) 14
+NinNA1 o 2. ba-nu-u₂ ŠE.AM u qe₂-e m[u-š]e-ṣu-u₂ [x x x]
+HuzNA1a o 2. ba-nu-u₂ ŠE#.AM# u₃# qe₂-e mu-še-ṣu-u₂ ur-qi₂-tu₄#
+BabaNB1 o 1'. [x x x x x x x x mu-še-ṣu]-u₂# ur#-qi₂#-[ti]
+NinNACom2 r 3'. [x x x ŠE].IM u₃ GU-e m[u-še-ṣu-u₂ x x x ...]
+NinNACom3 r 4'. [x x x x x x x x mu-še-ṣ]u-u₂ ur-qi-t[i ...]
+NinNACom4 r 3'-4'. b[a-nu]-u₂# ŠE.IM u G[U-e x x x x x x x] | ($___$) [G]U-um ṣi-hir-t[u ...]
+NinNACom5 r 7'. [x x x x x x x x x x x x x x x ...] an {se}GIG
+NinNACom6 i 6–10. {+ru}RU₂ & ba-nu-u | ($___$) SAR & ŠE.IM | ($___$) SAR & qu-u₂ | {+ma}MA₄
+& a-ṣu-u₂ | ($___$) SAR & ar₂-qu $(single ruling)
+BabaNBCom3 r 8'-9'. ba-nu-u₂ ŠE#.IM u GU-e [x x x x x x x] | ($___$) GU#-u₂# ṣi-hir#-t[u ...]
+
+93 †pagalguʾenna | ašarēd naphar bēlī || ša šaqâ | emūqāšu †AššNA1 pagalguʾenna ašarēd naphar bēl ilī ša šaqâ emūqāšu // cf. (LB 3272) Vs. 5
+NinNA4b r 2. [{d}pa₅]-gal-gu₂#-en#-na [x x x x x x x x x x x x x x]
+NinNA5 r 10. {d}p[a₅-gal-gu₂-en-na x x x x x x x x x x x x x x x]
+AššNA1 r 9. {d}pa₄-gal-gu₂-en-na a-ša₂-red nap-har EN DINGIR-MEŠ ša₂ ša₂-qa-a e-mu-qa-šu₂
+HuzNA2 r 5b. {d}pa₄-gal-gu₂-en-na a-ša₂-red nap-har be-li ša₂ ša₂-qa-a e-m[u-q]a-šu₂#
+NinNAQuo2 5'–6'. [{d}pa₄-gal-gu₂-en-na &] {d#}MIN & a-ša₂-r[ed x x x x] | ša₂ ša₂-qa-a# [x x x x]
+NinNAQuo3 3'–4'. [x x x x x x & x x & x x x] nap#-har be-li₃ | [x ša₂-qa]-a# e-mu-qa-šu₂
+
+155 rūqu | libbašu || rapaš† | karassu †NinNA2 lāʾiṭ // I.2 VI 138
+NinNA2 r 31'. ru-u-qu lib₃-ba-šu₂ la*-ʾ-iṭ k[a]r-as#-[su]
+NinNA3 r 21'. [x x x x x x r]a-pa-aš₂ ka-ra[s-su]
+HuzNA1a r 6'. ru#-qu₂ lib₃-ba-šu ra#-pa#-[aš₂ k]a-ra-as#-su
+SipNB1 r 31'. ru-u₂-qu li-ib-[ba-š]u ra-pa-aš ka-r[a-a]s-su
+BabaNB2 r 30'. ru-u₂-q[u l]i-ib-ba-šu ra-pa-aš ka-[ras]-sa
+BabaNB3 r 21'a. ru-u₂-qa [li]b₃-ba-šu ra-pa-aš₂ ka-ra-aš-sa :. $(line continues)
+UrkNB1 r 42'. [x (x) x x x x x ra-p]a-aš ka-ra#-a[š?-sa]
 ```
