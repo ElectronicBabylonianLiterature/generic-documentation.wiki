@@ -126,7 +126,7 @@ A Manuscript is a [Fragment](#110-fragment) that has been identified as a textua
 | | Khorsabad | `Kho` |
 | | Nineveh | `Nin` |
 | | Tarbiṣu | `Tar`|
-| Babylonia | | Baba |
+| Babylonia | | `Baba` |
 | | Babylon | `Bab`|
 | | Borsippa | `Bor`|
 | | Cutha | `Cut`|
