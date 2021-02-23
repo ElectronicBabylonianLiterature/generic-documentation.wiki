@@ -28,9 +28,10 @@ The first part of this document explains and defines key concepts and elements o
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.1 Create a List of Manuscripts](#221-create-a-list-of-manuscripts)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.2 Format Museum and Accession Numbers](#222-format-museum-and-accession-numbers)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.3 Set Sigla in the List of Manuscripts](#223-set-sigla-in-the-list-of-manuscripts)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.4 Deal with Tablet Series and Catchlines](#224-deal-with-tablet-series-and-catchlines)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.5 Add Bibliography and Notes](#225-add-bibliography-and-notes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.6 Write an Introduction](#226-write-an-introduction)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.4 Edit Colophons](#224-edit-colophons)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.5 Deal with Tablet Series and Catchlines](#225-deal-with-tablet-series-and-catchlines)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.6 Add Bibliography and Notes](#226-add-bibliography-and-notes)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.7 Write an Introduction](#227-write-an-introduction)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3 Reference Manuscript Lines](#23-reference-manuscript-lines)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.1 Sides and Columns](#231-sides-and-columns)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3.2 Line Numbers](#232-line-numbers)  
@@ -196,7 +197,7 @@ Manuscript Lines are assigned to a [Line of Text](#17-lines-of-text). They consi
 Information about the state of preservation, rulings, or the beginning and end of excerpts can be linked to a Manuscript Line, see the definition of the $-lines and cf. [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines-1). 
 
 ### 1.9.2 Paratextual and Discoursive Features (`@`-lines)
-Information about different structural components of a manuscript's text, like e.g. a date, colophon, or freely set demarcations of discourse units can be linked to a [Manuscript Line](#19-manuscript-lines), see the definition of [@-lines](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines).
+Information about different structural components of a manuscript's text, like e.g. a date or freely set demarcations of discourse units can be linked to a [Manuscript Line](#19-manuscript-lines), see the definition of [@-lines](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#-lines).On the transliteration of colophons see [2.2.4](#224-edit-colophons).
 
 ### 1.9.3 Notes (`#note:`)
 Notes can be added to [Manuscript Lines](#19-manuscript-lines) and [Lines of Text](#17-lines-of-text). Notes allow for emphasis in formatting, transliteration of Sumerian and Akkadian and [Bibliographical References](#111-bibliographical-references), see the formal definition of Note Lines [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#note-lines).
@@ -237,13 +238,32 @@ A manuscript siglum has to be unique within a [Chapter](#16-chapter). A siglum i
 `UrkHelSch1`
 `UrkHelSch2`
 
-### 2.2.4 Deal with Tablet Series and Catchlines
+### 2.2.4 Edit Colophons
+Colophons are to be edited in the respective field in the List of Manuscripts. The transliteration should follow the [eBL-ATF](https://github.com/ElectronicBabylonianLiterature/generic-documentation/wiki/eBL-ATF-and-other-ATF-flavors) standard as it applies to editions of [Fragments](#110-fragment) in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Note that the use of labels like e.g. `o` for obverse (see [2.3.1](#231-sides-and-columns)) is not allowed. Use [@-lines](#192-paratextual-and-discoursive-features--lines) instead.
+#### Example
+``````
+@reverse
+@catchline
+40'. u-kap-pit#-ma ti-a-ma-tu₄ [p]i-ti-iq-ša#
+$ 1 line blank
+41'. DUB.1.KAM e-nu-ma e-liš ul-tu UGU {giš}[l]e-u₅-um na-as#-hi
+42'. GABA.RI KA₂.DINGIR.RA{ki} ki-ma la-bir-ri-šu₂ SAR-m[a b]a-ri# x x (x) 15
+43'. tup-pi {m}{d}+AG-mu-še-ti-iq-UD.DA DUMU {m}[x x x] x x x [(x)]
+44'. pa-lih {d}AMAR.UTU u₃ {d}zar-pa-n[i-tu₄ x x x x x x]
+45'. u₃ me₂-reš-tu₄ NU TUM₃ ina ITI-šu₂# [ana EN-šu₂ GUR-šu₂]
+#note: On this line see @bib{RN2699@233–234 n. 12}.
+46'. {iti}GU₄ U₄.9.KAM MU.27.KAM {m}d[a-ri-a-muš LUGAL]
+$ end of side
+#note: @bib{RN497@Nr. 422}
+``````
+
+### 2.2.5 Deal with Tablet Series and Catchlines
 In a [Composition](#13-composition) with multiple ancient [Chapters](#16-chapter), [Manuscripts](#18-manuscript) with catchlines should be assigned a `Quo`-Siglum in the edition of the [Chapter](#16-chapter) that the catchline refers to. So if e.g. `NinNA1` would be a Manuscript of SB Gilg. II and contained a catchline that refers to SB Gilg. III, it should have `NinNAQuo1` as its siglum in the edition of SB Gilg. III.
 
-### 2.2.5 Add Bibliography and Notes
+### 2.2.6 Add Bibliography and Notes
 The list of manuscripts allows for notes to be added to every [Manuscript](#18-manuscript) and for [Manuscript](#18-manuscript) specific bibliographical references. If a text edition also contains copies of the edited tablets, separate entries should be created for edition and copy, respectively.
 
-### 2.2.6 Write an Introduction
+### 2.2.7 Write an Introduction
 The edition proper of every [Composition](#13-composition) will be accompanied by an introductory page with links to the [Chapters](#16-chapters), Lists of Manuscripts, basic bibliography and an introduction. Extent and content of the introduction are left to the discretion of the editor.
 
 ## 2.3 Reference Manuscript Lines
