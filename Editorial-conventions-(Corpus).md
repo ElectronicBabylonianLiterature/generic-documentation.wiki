@@ -362,7 +362,7 @@ Word forms should be in concordance with the [eBL-CDA](https://www.ebabylon.org/
 * _ilū_, not _ilānu_ for `DINGIR.DINGIR` and `DINGIR-MEŠ`
 * For the normalisation of I-_w_ preterite forms we use the short and not the long forms, so _ubil_, not _ūbil_ (pace v.Soden, with Huehnergard “Three Notes on Akkadian Morphology,” _Fs Lambdin_ (1987) 191–193).
 * Vetitive particle should be put as ai following the eBL-_CDA_
-* _igīgū/ī_ and _anunakkū/ī_
+* _igīgū/ī_ and _anunnakkū/ī_
 * _ayyu_ „which“, not ayyû
 
 ## 2.6 Reconstruct a Standard Spelling
