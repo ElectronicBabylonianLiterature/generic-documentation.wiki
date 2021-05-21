@@ -7,6 +7,7 @@
 * [Line number is a sequence of non-space characters](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/structuretutorial/index.html#d2e18411). Conversion to the stricter eBL-format is not possible in the general case.
 * [\* = Bullet](http://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html#d2e19777), the "1" used at the start of each line in lexical texts, omen compendia, etc.. Should be converted to DIŠ.
 * `\t` always will be converted to a space character ` `.
+* Only interlinear [translations] are supported. The extent of the translation can be given after the language code, e.g. `tr.en.(o iii 3):`.
 
 ## Legacy grammar
 * Vowels (`[aeiuAEIU]`) can have acute and grave accents, which correspond to `₂` and `₃` in the sign respectively. Thus, `šá` → `ša₂`, `àm` → `am₃`
