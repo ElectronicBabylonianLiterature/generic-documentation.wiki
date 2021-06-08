@@ -120,6 +120,8 @@ Once fully implemented the flexible line numerals will be able to meet all kinds
 ## 1.8 Manuscript
 A Manuscript is a [Fragment](#110-fragment) that has been identified as a textual witness of a [Composition](#13-composition). Classifying a clay tablet as a Manuscript says nothing about its state of preservation: Manuscripts can be quite fragmentary. Manuscripts are edited in a [Corpus](#11-corpus). In the future tablets edited as Manuscripts of a [Corpus](#11-corpus) will be automatically extracted and put in the [Fragmentarium](https://www.ebabylon.org/fragmentarium). Each Manuscript has the following properties: [Provenance](#181-provenance), [Period](#182-period), [Type](#183-type). The bibliographical information for each Manuscript can be added in the [List of Manuscripts](#22-prepare-the-edition-of-a-composition).
 
+Standard Text (`Std`) is an extra option available under [Provenance](#181-provenance). Standard Text manuscripts are not specified with regard to [Period](#182-period) and [Type](#183-type). They are a means to provide the reader with a reconstructed standard spelling, see [2.6 Reconstruct a Standard Spelling](#26-reconstruct-a-standard-spelling).
+
 ### 1.8.1 Provenance
 | Region | Place | Siglum |
 |--------|:------|:--------|
@@ -407,7 +409,22 @@ Follow the rules outlined by Lambert _Babylonian Creation Myth_ (2013) 17–34 a
 [Notes](#193-notes-note) can be added to [Lines of Text](#17-lines-of-text) and [Manuscript Lines](#19-manuscript-lines). Commentary in Notes should, in general, be kept to the necessary minimum. For the correct formatting see [Bibliographical References](#111-bibliographical-references) above. The text surrounding the Bibliographical Reference in a note is free text. So abbreviations like `cf.`, `see`. can be used if needed. Once processed the references will be displayed as Author, Year: Pages. The name of the author can not be suppressed.
 
 ## 2.9 Translation
-Translations are to be added to the respective [Lines of Text](#17-lines-of-text). Similar to [Notes](#193-notes-note) the translation sits in its own line beginning with `#tr`, followed by a language code (e.g. `en`, `de`, `ar` etc. in accordance with  [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), the extent of the translation in round brakets (e.g. `(o 3-4)`), a colon, and the translation itself with the same inline formatting options that are available in [Notes](#193-notes-note). Language code and extent are each appended to the preceeding element with a period, e.g. `#tr.de.(o 1-3):`. Both are facultative. If no language code is given (e.g. `#tr:`) the default language is English. If an extent is given the translation should be added to the first line in the range.
+Translations are to be added to the respective [Lines of Text](#17-lines-of-text). Similar to [Notes](#193-notes-note) the translation sits in its own line beginning with `#tr`, followed by a language code (e.g. `en`, `de`, `ar` etc. in accordance with  [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), the extent of the translation in parantheses, a colon, and the translation itself with the same inline formatting options that are available in [Notes](#193-notes-note). Language code and extent are each appended to the preceeding element with a period, e.g. `#tr.de:`. Both are facultative. If no language code is given (e.g. `#tr:`) the default language is English. If an extent is given the translation should be added to the first line in the range and the parentheses should contain the last line of the range, e.g.:
+#### With Lines of Text
+```
+1. enūma
+#tr.en.(3): When above heaven had not been named.
+2. eliš
+3. lā nabû šamāmū
+```
+#### With Manuscript Lines (to be used in the Fragmentarium)
+```
+@obverse
+1. e-nu-ma
+#tr.en.(o 3): When above heaven had not been named.
+2. e-liš
+3. la na-bu-u₂ ša-ma-mu
+```
 
 ## 2.10 Canonical Examples
 ```
