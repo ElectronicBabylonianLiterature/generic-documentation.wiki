@@ -110,7 +110,7 @@ The designation of chapters is free. Depending on the particularities of a given
 [Manuscripts](#18-manuscript) are assigned to Chapters as textual witnesses.
 
 ## 1.7 Lines of Text
-A sequence of Lines of Text constitutes a [Chapter](#16-chapter) of a [Composition](#13-composition). Each Line of Text consists of a line number and some transcribed text (normalised text). Optional elements are the indication of [Parallel Lines](#274-parallel-lines), an [Apparatus](#271-alignment-and-apparatus) with textual variants, and [Notes](#193-notes-note). Line numbers can be strict or loose (loose line numbers are not implemented yet), cf. the [formal definition](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#text-lines). Strict numbers allow for ranges (`1–4`), the representation of lacunae in the sequence  (`1, 2, 3, a+1, a+2, b+1, b+2 ...`), disambiguation (`1a, 1b, 1c, ...`) and the addition of a prime (`1ʹ`).  
+A sequence of Lines of Text constitutes a [Chapter](#16-chapter) of a [Composition](#13-composition). Each Line of Text consists of a line number and some transcribed text (normalised text) preceded by `%n`. Optional elements are the indication of [Parallel Lines](#274-parallel-lines), an [Apparatus](#271-alignment-and-apparatus) with textual variants, and [Notes](#193-notes-note). Line numbers can be strict or loose (loose line numbers are not implemented yet), cf. the [formal definition](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#text-lines). Strict numbers allow for ranges (`1–4`), the representation of lacunae in the sequence  (`1, 2, 3, a+1, a+2, b+1, b+2 ...`), disambiguation (`1a, 1b, 1c, ...`) and the addition of a prime (`1ʹ`).  
 Once fully implemented the flexible line numerals will be able to meet all kinds of editorial needs.  
 [Manuscript Lines](#19-manuscript-lines) are assigned to Lines of Text and contain the textual data that their reconstruction is based on.
 
@@ -181,7 +181,7 @@ For some of the Periods (`OB, MB, MA, NA, LB`) there is the option to specify if
 ### 1.8.3 Type
 ø: A library [Manuscript](#18-manuscript) contains a complete [Composition](#13-composition) or [Chapter](#16-chapter). Library is the default type.  
 `Sch`: School [Manuscripts](#18-manuscript) contain multiple excerpts form different [Compositions](#13-composition).  
-`Com`: A commentary [Manuscript](#18-manuscript) is a text that cites sections of a text in order to explain them. When sections of the text are cited in commentaries on other works (e.g. quotations of _Enūma eliš_ in an astrological commentary), those commentary tablets are classified as `Quo`.
+`Com`: A commentary [Manuscript](#18-manuscript) is a text that cites sections of a text in order to explain them. When sections of the text are cited in commentaries on other works (e.g. quotations of _Enūma eliš_ in an astrological commentary), those commentary tablets are classified as `Quo`.  
 `Quo`: Quotations are singular [Lines of Text](#17-lines-of-text) that are cited in a different context, usually in order to elucidate a line or word of a different [Composition](#13-composition) or to refer to a [Composition](#13-composition) or [Chapter](#16-chapter) via its incipit (e.g. catalogue entries, catchlines).  
 `Ex`: Excerpt [Manuscripts](#18-manuscript) only contain a part of a given [Chapter](#16-chapter) and are not school manuscripts.  
 `Par`: Parallel [Manuscripts](#18-manuscript) attest to a text that runs parallel to an edited [Composition](#13-composition) but are themselves not Manuscripts of that Composition as they deviate substantially in other places.  
@@ -289,7 +289,7 @@ The numbering of [Manuscript Lines](#19-manuscript-lines) on a side or in a colu
 If a [Line of Text](#17-lines-of-text) is spread over multiple [Manuscript Lines](#19-manuscript-lines) use a number range. Don't use `1f.`, `1seq.`, but `1-2`. The line breaks between words should be indicated with a `|`, for linebreaks within a word us `;`.
 
 ### 2.3.4 Multiple Lines of Text in One Manuscript Line
-Add lower case letters (`a, b, c`) to the line number if a [Manuscript Line](#19-manuscript-lines) contains more than one [Line of Text](#17-lines-of-text). If the endpoint of a [Line of Text](#17-line-of-text) is indicated with a _Glossenkeil_, transliterate it as `:` or `:.` respectively. The _Glossenkeil_ should always be transliterated at the end of that line and not at the beginning of the next. In these cases, the _Glossenkeil_ should always be followed by the annotation `$ line continues`.
+Add lower case letters (`a, b, c`) to the line number if a [Manuscript Line](#19-manuscript-lines) contains more than one [Line of Text](#17-lines-of-text). If the endpoint of a [Line of Text](#17-line-of-text) is indicated with a _Glossenkeil_, transliterate it as `:` or `:.` respectively. The _Glossenkeil_ should always be transliterated at the end of that line and not at the beginning of the next. The next line should always contain the annotation `$ line continues`.
 
 ## 2.4 Transliterate Manuscript Lines
 The transliteration should follow the [eBL-ATF standard](https://github.com/ElectronicBabylonianLiterature/generic-documentation/wiki/eBL-ATF-and-other-ATF-flavors) that also applies to the Fragmentarium. The most important rules will also be illustrated below:
@@ -299,7 +299,7 @@ If a word is partly preserved the spelling of the broken part is to be supplied.
 If a line is partly broken off, it should be indicated how many signs are lost by putting the respective number of `x`-signs between square brackets, e.g. `[x x x] e-liš la na-bu-u₂ ša₂-ma-mu`. Don’t use `[...]`, unless there is no other option (e.g. variant lines, that are only partially preserved, commentaries that are only attested in a single partly preserved manuscript etc.). The estimation of the size of a gap or part that is broken off should always be indicated by the respective number of `x`-signs between square brackets. For complex signs like e.g., `ABZU` put one `x`.
 
 ### 2.4.2 Rulings
-The annotation `$ single ruling` and `$ double ruling` for rulings on a [Manuscript](#18-manuscript) should be placed at the end of the [Manuscript Line](#19-manuscript-lines) that precedes the ruling, cf. the [definition](#191-material-and-structural-features--lines) of `$`-lines.
+The annotation `$ single ruling` and `$ double ruling` for rulings on a [Manuscript](#18-manuscript) should be placed in a new line following the [Manuscript Line](#19-manuscript-lines) that precedes the ruling, cf. the [definition](#191-material-and-structural-features--lines) of `$`-lines.
 
 ### 2.4.3 Erasures
 The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SIGNS_WRITTEN_OVER_AN_ERASURE>°`, cf. the formal definition [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#labels). There is no need to combine the mark-up of erased signs with the mark-up of superfluous signs (`<<KA>>`).
@@ -308,10 +308,10 @@ The transliteration of erasures uses the following schema: `°<ERASED_SIGNS>\<SI
 To transliterate the punctuation in the [Manuscripts](#18-manuscript) from Amarna use the Unicode character U+2022 “•” (see [here](https://github.com/ElectronicBabylonianLiterature/ebl-api/blob/master/docs/ebl-atf.md#non-normalized-text)). The same set of flags (`#, !, ?, *`) and brackets (`[ ], ( ), °\°`) applicable to cuneiform signs can also be applied to the bullet. If an ink dot is placed above a cuneiform sign on the tablet, the bullet documenting the ink dot in the transliteration follows the respective sign.
 
 ### 2.4.5 Preserved Edges
-The annotation `$ end of side` and `$ end of column` for the preserved edges is to be put at the end of the last line of a side or column.
+The annotation `$ end of side` and `$ end of column` for the preserved edges is to be put in a new line following the last line of a side or column.
 
 ### 2.4.6 Beginning and End of Excerpts
-If the beginning of an excerpt on a Tablet with multiple excerpts is preserved put `$ beginning of excerpt` after the first line of an excerpt. If the end of an excerpt is preserved put `$ end of excerpt` after the last line of the excerpt.
+If the beginning of an excerpt on a Tablet with multiple excerpts is preserved put `$ beginning of excerpt` in a new line following the first line of an excerpt. If the end of an excerpt is preserved put `$ end of excerpt` after the last line of the excerpt.
 
 ### 2.4.7 Ligatures
 Ligatures are transliterated conventionally by putting a `+`-sign between the respective signs, e.g. `{d}+en-lil₂`.
@@ -326,14 +326,18 @@ The signs with the reading /kam/ are to be transliterated in the following manne
 * ABZ Nr. 406 𒆚 = KAM@v
 
 ### 2.4.10 KIMIN
-Transliterate `KIMIN` as a logogram. In the normalisation, the word or words that are indicated by `KIMIN` are to be put in round brackets. If one of the manuscripts spells out what another abbreviates with `KIMIN`, no brackets are needed.
+Transliterate `KIMIN` as a logogram. In the normalisation, the word or words that are indicated by `KIMIN` are to be put in round brackets. If one of the manuscripts spells out what another abbreviates with `KIMIN`, no brackets are needed. The text represented by `KIMIN` or `MIN` can be supplied in `<(...)>`, e.g. `{d}MIN<(AMAR.UTU)>`.
 
 ### 2.4.11 Editorial Annotations and Interventions
 Put `!?` after a sign to indicate that it needs collation.  
 Mark emendations as `zu!(SU)`, not `zu!(“SU”)` or `zu!(copy: “SU”)` etc.  
 There is no special mark-up for signs that are documented in older copies but not preserved anymore in the actual state of the respective tablet. In such cases, a comment can be put in the Note to the respective line. 
  
-If a [Manuscript](#18-manuscript) omits a [Line of Text](#17-lines-of-text), document this as e.g. `NinNA1. $ 1 line omitted`.  
+If a [Manuscript](#18-manuscript) omits a [Line of Text](#17-lines-of-text), document this as in the following manner:
+```
+NinNA1
+$ 1 line omitted
+```
 If you encounter a wrong sequence of signs on a tablet, transliterate them in the corrected order and put `:` between the signs whose position has been altered in the correction. So e.g. if a tablet has `wi a lum` transliterate this as `a:wi-lum`.
 
 ## 2.5 Reconstruct the Lines of Text
@@ -348,7 +352,7 @@ The editions prepared within the framework of the eBL-project are both critical 
 The aim is to present the reader with a version of a text that is in accordance with the rules of Standard Babylonian grammar. Variant readings should only be given in the apparatus to the normalised line if they demand a different translation, i.e. lexical variants and morphological variants of verbal predicates (for the conventions see below). The normalised line is conceptualised as an intermediary step between the transliteration and the translation, and thus as a means of making exegetical options apparent to the reader – e.g. the grammatical analysis of a given line –, and not as the representation of an original or archetype. It also has the advantage that the normalised version is linguistically uniform and not a mixture of all the different dialects (Assyrian, Late Babylonian etc.) occurring in manuscripts of Standard Babylonian literature. The latter is inevitably the case if an editor refrains from _emendatio_.
 
 ### 2.5.2 Normalisation
-In general, the normalisation is to be understood as a phonemic representation of a line and not as its phonetic rendering. If a part of a line can not be reconstructed, this is indicated by putting `…` in the normalisation. Always use lower case letters, even for names.
+In general, the normalisation is to be understood as a phonemic representation of a line and not as its phonetic rendering. If a part of a line can not be reconstructed, this is indicated by putting `...` in the normalisation. Always use lower case letters, even for names.
 
 ### 2.5.3 Grammer and Lexicon
 Word forms should be in concordance with the [eBL-CDA](https://www.ebabylon.org/dictionary). In difficult cases a justified deviation from this rule is possible. With regards to Grammar, _GAG_ ³ applies.
@@ -400,23 +404,33 @@ Follow the rules outlined by Lambert _Babylonian Creation Myth_ (2013) 17–34 a
 
 ### 2.9 Canonical Examples
 ```
-41'. uballaṭ | marṣa || ša ubburūš | liʾbu
-	UrkHel1 r 7a. u₂-bal-laṭ GIG ša₂ ub-bu-ru-uš li-bi $(line continues)
-	UrkHel3 o 13. {(he-pi₂)} GIG ša₂ ub-bu-ru-šu₂ le-e-bu
-42'. utār-ma† | ultu arallê || šibṭa | namtara	† UrkHel3 itâr
-	UrkHel1 r 7b. u₂-tari(GUR)-ma <ul-tu> a-ra-le-e ši-biṭ {d}nam-tar-ri
-	UrkHel3 o 14. i-ta-ri ul-tu a-ra-al-le-e ši-biṭ nam-ta-ri
-	UncNBSch1 i 1–3. u₂-ta-ru₃ | <ul-tu₂> a-ra-le-e | ši-biṭ nam-tar-ri |
-43'. ša ina irtīšu || uzabbilu† | napšassu	† UrkHel1 & UnkSchNB1 izabbil
-	UrkHel1 r 8a. ša₂ ina GABA-šu₂ i-zab-bil nap-šat-su $(line continues)
-	UrkHel3 15a. ša₂ ina GABA-šu₂ u₂-zab#-bil nap-šat-su : $(line continues)
-	UncNBSch1 i 4–5a. ša₂ <ina> GABA!-šu₂ i-zab-bil | nap-šat#-su# $(line continues)
-44'. mūtu | īrimūšī-ma || našûšu | ana qabri
-	UrkHel1 r 8b. mu-u₂-tu₂ i-ri-mu-ši-ma na-šu-šu₂ a-na qab-ri₃
-	UrkHel3 15b. mu-u₂-tu i-ri-mu-ši-ma <...>
+41'. %n uballaṭ | marṣa || ša ubburūš | liʾbu
+UrkHel1 r 7a. u₂-bal-laṭ GIG ša₂ ub-bu-ru-uš li-bi
+$ line continues
+UrkHel3 o 13. {(he-pi₂)} <(u₂-bal-laṭ)> GIG ša₂ ub-bu-ru-šu₂ le-e-bu
+
+42'. %n utār-ma† | ultu arallê || šibṭa | namtara
+† UrkHel3 itâr
+UrkHel1 r 7b. u₂-tari(GUR)-ma <ul-tu> a-ra-le-e ši-biṭ {d}nam-tar-ri
+UrkHel3 o 14. i-ta-ri ul-tu a-ra-al-le-e ši-biṭ nam-ta-ri
+UncNBSch1 i 1–3. u₂-ta-ru₃ | <ul-tu₂> a-ra-le-e | ši-biṭ nam-tar-ri |
+
+43'. %n ša ina irtīšu || uzabbilu† | napšassu
+† UrkHel1 & UnkSchNB1 izabbil
+UrkHel1 r 8a. ša₂ ina GABA-šu₂ i-zab-bil nap-šat-su
+$ line continues
+UrkHel3 15a. ša₂ ina GABA-šu₂ u₂-zab#-bil nap-šat-su :
+$ line continues
+UncNBSch1 i 4–5a. ša₂ <ina> GABA!-šu₂ i-zab-bil | nap-šat#-su#
+$ line continues
+
+44'. %n mūtu | īrimūšī-ma || našûšu | ana qabri
+UrkHel1 r 8b. mu-u₂-tu₂ i-ri-mu-ši-ma na-šu-šu₂ a-na qab-ri₃
+UrkHel3 15b. mu-u₂-tu i-ri-mu-ši-ma <...>
 ```
 ```
-2 bānû (|) ê (|) u qê || mušēṣû (|) urqīti // (Marduk 5) 14
+2. %n bānû (|) ê (|) u qê || mušēṣû (|) urqīti
+// (Marduk 5 14)
 NinNA1 o 2. ba-nu-u₂ ŠE.AM u qe₂-e m[u-š]e-ṣu-u₂ [x x x]
 HuzNA1a o 2. ba-nu-u₂ ŠE#.AM# u₃# qe₂-e mu-še-ṣu-u₂ ur-qi₂-tu₄#
 BabaNB1 o 1'. [x x x x x x x x mu-še-ṣu]-u₂# ur#-qi₂#-[ti]
@@ -428,7 +442,9 @@ NinNACom6 i 6–10. {+ru}RU₂ & ba-nu-u | ($___$) SAR & ŠE.IM | ($___$) SAR & 
 & a-ṣu-u₂ | ($___$) SAR & ar₂-qu $(single ruling)
 BabaNBCom3 r 8'-9'. ba-nu-u₂ ŠE#.IM u GU-e [x x x x x x x] | ($___$) GU#-u₂# ṣi-hir#-t[u ...]
 
-93 †pagalguʾenna | ašarēd naphar bēlī || ša šaqâ | emūqāšu †AššNA1 pagalguʾenna ašarēd naphar bēl ilī ša šaqâ emūqāšu // cf. (LB 3272) Vs. 5
+93. %n †pagalguʾenna | ašarēd naphar bēlī || ša šaqâ | emūqāšu
+†AššNA1 pagalguʾenna ašarēd naphar bēl ilī ša šaqâ emūqāšu
+// cf. (LB 3272 Vs. 5)
 NinNA4b r 2. [{d}pa₅]-gal-gu₂#-en#-na [x x x x x x x x x x x x x x]
 NinNA5 r 10. {d}p[a₅-gal-gu₂-en-na x x x x x x x x x x x x x x x]
 AššNA1 r 9. {d}pa₄-gal-gu₂-en-na a-ša₂-red nap-har EN DINGIR-MEŠ ša₂ ša₂-qa-a e-mu-qa-šu₂
@@ -436,12 +452,15 @@ HuzNA2 r 5b. {d}pa₄-gal-gu₂-en-na a-ša₂-red nap-har be-li ša₂ ša₂-q
 NinNAQuo2 5'–6'. [{d}pa₄-gal-gu₂-en-na &] {d#}MIN & a-ša₂-r[ed x x x x] | ša₂ ša₂-qa-a# [x x x x]
 NinNAQuo3 3'–4'. [x x x x x x & x x & x x x] nap#-har be-li₃ | [x ša₂-qa]-a# e-mu-qa-šu₂
 
-155 rūqu | libbašu || rapaš† | karassu †NinNA2 lāʾiṭ // I.2 VI 138
+155. %n rūqu | libbašu || rapaš† | karassu
+†NinNA2 lāʾiṭ
+// I.2 VI 138
 NinNA2 r 31'. ru-u-qu lib₃-ba-šu₂ la*-ʾ-iṭ k[a]r-as#-[su]
 NinNA3 r 21'. [x x x x x x r]a-pa-aš₂ ka-ra[s-su]
 HuzNA1a r 6'. ru#-qu₂ lib₃-ba-šu ra#-pa#-[aš₂ k]a-ra-as#-su
 SipNB1 r 31'. ru-u₂-qu li-ib-[ba-š]u ra-pa-aš ka-r[a-a]s-su
 BabaNB2 r 30'. ru-u₂-q[u l]i-ib-ba-šu ra-pa-aš ka-[ras]-sa
-BabaNB3 r 21'a. ru-u₂-qa [li]b₃-ba-šu ra-pa-aš₂ ka-ra-aš-sa :. $(line continues)
+BabaNB3 r 21'a. ru-u₂-qa [li]b₃-ba-šu ra-pa-aš₂ ka-ra-aš-sa :.
+$ line continues
 UrkNB1 r 42'. [x (x) x x x x x ra-p]a-aš ka-ra#-a[š?-sa]
 ```
