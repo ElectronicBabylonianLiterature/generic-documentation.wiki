@@ -365,7 +365,7 @@ Word forms should be in concordance with the [eBL-CDA](https://www.ebabylon.org/
 
 ### 2.5.4 Some Special Cases and Recurring Questions
 * _tiāmtu_ with case inflexion instead of _tiāmat_ (see Borger _OrNS_ 77 (2008) 272 (Rez. Talon SAACT 4))
-* The divine name _ānum_ should be transcribed as _ānu_ (with long _ā_, see Edzard, _Sumerian Grammar_ (2003) 13; since it appears in the last position of the verse, e.g. in _Ee_ I 105) but transliterated as `a-num` or `a-nim`, as the sign `NUM` is otherwise hardly ever used to write /nu/.
+* The divine name _ānum_ should be transcribed as _ānu_ (with long _ā_, see Edzard, _Sumerian Grammar_ (2003) 13; since it appears in the last position of the verse, e.g. in _Ee_ I 105, IV 4. 6. 44, VI 147) but transliterated as `a-num` or `a-nim`, as the sign `NUM` is otherwise hardly ever used to write /nu/.
 * Don’t decline names, unless the cases are clearly marked in the respective spellings (e.g. `ap-sa-a`).
 * Avoid genitive in /e/ except for Assyrian tablets
 * _qereb_, not _qirib_
