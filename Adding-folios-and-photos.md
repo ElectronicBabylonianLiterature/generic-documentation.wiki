@@ -20,7 +20,7 @@ Upload photos to the `photos` GridFS bucket. The filename must be in the form `<
 
 - Create scope in Auth0 (`Authorization > Permissions`)
 - Add it to a role (`Authorization > Roles`)
-- Add a scope to API (`APIs > Dictionary`)
+- Add a scope to API (`Applications > APIs > Dictionary`)
 - Change frontend code to request new scope
 
 ### Upload images
