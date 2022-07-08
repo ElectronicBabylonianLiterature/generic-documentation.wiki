@@ -439,8 +439,7 @@ UrkHel1 r 7b. u₂-tari(GUR)-ma <ul-tu> a-ra-le-e ši-biṭ {d}nam-tar-ri
 UrkHel3 o 14. i-ta-ri ul-tu a-ra-al-le-e ši-biṭ nam-ta-ri
 UncNBSch1 i 1–3. u₂-ta-ru₃ | <ul-tu₂> a-ra-le-e | ši-biṭ nam-tar-ri |
 
-43'. %n ša ina irtīšu || uzabbilu† | napšassu
-† UrkHel1 & UnkSchNB1 izabbil
+43'. %n ša ina irtīšu || uzabbilu | napšassu
 UrkHel1 r 8a. ša₂ ina GABA-šu₂ i-zab-bil nap-šat-su
 $ line continues
 UrkHel3 15a. ša₂ ina GABA-šu₂ u₂-zab#-bil nap-šat-su :
@@ -467,8 +466,7 @@ NinNACom6 i 6-10. !bs {+ru}RU₂ & !cm ba-nu-u | ($___$) !bs SAR & !cm ŠE.IM | 
 $ single ruling
 BabaNBCom3 r 8'-9'. !qt ba-nu-u₂ ŠE#.IM u GU-e [x x x x x x x] | !zz ($___$) GU#-u₂# ṣi-hir#-t[u ...]
 
-93. %n †pagalguʾenna | ašarēd naphar bēlī || ša šaqâ | emūqāšu
-†AššNA1 pagalguʾenna ašarēd naphar bēl ilī ša šaqâ emūqāšu
+93. %n pagalguʾenna | ašarēd naphar bēlī || ša šaqâ | emūqāšu
 // cf. (LB 3272 Vs. 5)
 NinNA4b r 2. [{d}pa₅]-gal-gu₂#-en#-na [x x x x x x x x x x x x x x]
 NinNA5 r 10. {d}p[a₅-gal-gu₂-en-na x x x x x x x x x x x x x x x]
@@ -477,8 +475,7 @@ HuzNA2 r 5b. {d}pa₄-gal-gu₂-en-na a-ša₂-red nap-har be-li ša₂ ša₂-q
 NinNAQuo2 5'–6'. [{d}pa₄-gal-gu₂-en-na &] {d#}MIN & a-ša₂-r[ed x x x x] | ša₂ ša₂-qa-a# [x x x x]
 NinNAQuo3 3'–4'. [x x x x x x & x x & x x x] nap#-har be-li₃ | [x ša₂-qa]-a# e-mu-qa-šu₂
 
-155. %n rūqu | libbašu || rapaš† | karassu
-†NinNA2 lāʾiṭ
+155. %n rūqu | libbašu || rapaš | karassu
 // I.2 VI 138
 NinNA2 r 31'. ru-u-qu lib₃-ba-šu₂ la*-ʾ-iṭ k[a]r-as#-[su]
 NinNA3 r 21'. [x x x x x x r]a-pa-aš₂ ka-ra[s-su]
@@ -489,3 +486,5 @@ BabaNB3 r 21'a. ru-u₂-qa [li]b₃-ba-šu ra-pa-aš₂ ka-ra-aš-sa :.
 $ line continues
 UrkNB1 r 42'. [x (x) x x x x x ra-p]a-aš ka-ra#-a[š?-sa]
 ```
+
+Variants are imported independently
